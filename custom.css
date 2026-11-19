@@ -1,0 +1,66 @@
+/* Default font */
+body {
+  font-family: 'Urbanist', sans-serif;
+}
+
+/* Jost for titles and headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+small,
+.subtitle,
+.title,
+.section-title,
+.page-title,
+label {
+  font-family: 'Jost', sans-serif;
+}
+
+/* Optional font utility classes */
+.urbanist {
+  font-family: 'Urbanist', sans-serif;
+}
+
+.jost {
+  font-family: 'Jost', sans-serif;
+}
+
+[data-theme='jam'] {
+  --color-primary: #4A192C;
+  --color-accent: #EE9F31;
+  --color-secondary: #B83B5E;
+  --color-berry: #2B1B17;
+  --color-olive: #5C7457;
+  --color-bg: #C86D51;
+  --color-ivory: #FAF3E0;
+
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-dark);
+}
+
+.hero {
+  background-image: url("https://static.vecteezy.com/system/resources/thumbnails/038/942/428/small_2x/ai-generated-a-scoop-of-ice-cream-with-sprinkles-and-confetti-photo.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  text-shadow: 2px 2px 5px var(--color-dark);
+  font-size: clamp(3rem, 7vw, 95px);
+  color: var(--color-bg);
+}
+
+footer {
+  background-color: var(--color-secondary);
+  color: var(--color-bg);
+}
