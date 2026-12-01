@@ -132,46 +132,59 @@
   <!-- YouTube over the photo in styles.css (.hero-poster). data-video is the id
          from a YouTube URL: swap it, then fix the footer credit. data-start and
          data-end pick the looped clip, in seconds; 338 to 410 is sunlit. -->
+
+  <!-- ===== HERO ===== -->
   <header data-nav-under class="hero-stage min-h-[80vh] md:min-h-[90vh] grid">
-    <div class="hero-poster" data-video="WhWc3b3KhnY" data-start="338" data-end="410" data-hero-video></div>
+
+    <!-- Static hero image -->
+    <div class="hero-poster">
+      <img src="heroimg.png" alt="Jam and Jelly restaurant" class="absolute inset-0 w-full h-full object-cover" />
+    </div>
+
     <div class="hero-scrim"></div>
 
     <div class="relative z-10 self-center px-6 py-24 md:py-32 w-full">
-      <!-- .hero-rise: the words below rise in, one after another, as the page
-             opens. -->
       <div class="hero-rise max-w-5xl mx-auto text-center text-white">
+
         <p
           class="inline-flex items-center gap-2 rounded-full bg-black/50 px-4 py-1.5 text-sm font-semibold tracking-wide mb-8">
           <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="10" />
             <path d="M12 6v6l4 2" />
-          </svg> Open Wednesday to Sunday
+          </svg>
+          Open Wednesday to Sunday
         </p>
+
         <h1 class="font-display text-6xl md:text-8xl lg:text-9xl font-bold leading-[0.95] tracking-tight mb-8">
           Jam and Jelly
         </h1>
+
         <p class="text-xl md:text-2xl mb-10 max-w-2xl mx-auto">
-          One sentence. What kind of cooking, and who it is for. Not "an
-          unforgettable culinary journey" — say what is actually on the plate.
+          We make homemade jams and jellies in a variety of fruity flavors for families and anyone who loves a sweet
+          spread on toast, biscuits, or baked goods.
         </p>
+
         <div class="flex flex-col sm:flex-row gap-3 justify-center">
           <a class="btn btn-primary btn-lg" href="visit.html#book">Book a table</a>
-          <!-- One call to action. The menu is a second path, so it gets an
-                 outline, not a fill. -->
           <a class="btn btn-lg btn-outline text-white border-white/70 hover:bg-white hover:text-black"
             href="menu.html">Read the menu</a>
         </div>
+
       </div>
     </div>
 
-    <!-- The scroll cue: a nudge toward the rest of the page, on wide screens. -->
     <a class="hero-cue hidden md:grid place-items-center size-11 rounded-full border border-white/60 hover:bg-white/10"
-      href="#main" aria-label="Scroll down"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      href="#main" aria-label="Scroll down">
+      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
         <path d="m6 9 6 6 6-6" />
-      </svg></a>
+      </svg>
+    </a>
+
   </header>
+  <!-- ===== END HERO ===== -->
+
   <!-- ===== END HERO ===== -->
 
   <main id="main">
@@ -224,108 +237,114 @@
     </section>
     <!-- ===== END FACTS ===== -->
 
+
     <!-- ===== DISHES ===== -->
-    <!-- Three, and parallel: if one has a photo, they all do. Every <img> keeps
-           its width and height, so the page doesn't jump while pictures load. -->
+    <!-- Four jar sizes and prices -->
     <section id="dishes" class="px-6 py-20 md:py-28 max-w-6xl mx-auto">
+
       <div class="flex flex-wrap items-end justify-between gap-6 mb-12" data-reveal>
         <div class="max-w-2xl">
           <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">This week</p>
-          <h2 class="font-display text-4xl md:text-5xl font-bold mb-4">What we are cooking</h2>
-          <p class="text-lg opacity-80">Two sentences of context. What changed on the menu, and why.</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold mb-4">Sizes and Prices</h2>
+          <p class="text-lg opacity-80">
+            We offer homemade jams and jellies at affordable prices. Each jar is made with
+            care using quality ingredients to give customers a delicious, fresh taste.
+          </p>
         </div>
-        <a class="btn btn-outline" href="menu.html">The whole menu <svg class="size-4" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+        <a class="btn btn-outline" href="menu.html">
+          The whole menu
+          <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M5 12h14" />
             <path d="m12 5 7 7-7 7" />
-          </svg></a>
+          </svg>
+        </a>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- alt says what the image is FOR. Then credit it in the footer.
-               data-reveal fades each card up as it scrolls into view. -->
+      <!-- FOUR JAR SIZE CARDS -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- 4 OZ CARD -->
         <article
           class="card bg-base-200 shadow-lg overflow-hidden group transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
           data-reveal>
           <figure class="aspect-[4/3] overflow-hidden">
-            <img class="size-full object-cover transition duration-500 group-hover:scale-105" src="img/dish-pasta.jpg"
-              width="900" height="675" loading="lazy" alt="Spaghetti in tomato sauce under rocket and shaved cheese" />
+            <img class="size-full object-cover transition duration-500 group-hover:scale-105" src="img/4ozjar.png"
+              width="900" height="675" loading="lazy" alt="Homemade jam in a small jar" />
           </figure>
           <div class="card-body">
             <div class="flex items-baseline justify-between gap-4">
-              <h3 class="card-title font-display text-2xl">First dish</h3>
-              <p class="grow-0 font-bold text-primary text-lg">$00</p>
+              <h3 class="card-title font-display text-2xl">4 oz</h3>
+              <p class="grow-0 font-bold text-primary text-lg">$5</p>
             </div>
-            <p class="opacity-80">Two lines. What it is, and the one thing in it worth naming.</p>
+            <p class="opacity-80">A small jar, perfect for trying a new flavor or giving as a gift.</p>
             <div class="card-actions mt-2">
-              <span class="badge badge-outline gap-1"><svg class="size-3.5" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path
-                    d="M11 20a10 10 0 0010-10 25.9 25.9 0 00-1.04-7.281 1 1 0 00-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0011 20" />
-                  <path d="M2 21a5 5 0 012.911-4.544C7.613 15.212 8.351 15.24 11 13" />
-                </svg> Vegetarian</span>
             </div>
           </div>
         </article>
 
+        <!-- 8 OZ CARD -->
         <article
           class="card bg-base-200 shadow-lg overflow-hidden group transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
           data-reveal>
           <figure class="aspect-[4/3] overflow-hidden">
-            <img class="size-full object-cover transition duration-500 group-hover:scale-105" src="img/dish-salmon.jpg"
-              width="900" height="675" loading="lazy" alt="Seared salmon topped with shrimp, beside creamed spinach" />
+            <img class="size-full object-cover transition duration-500 group-hover:scale-105" src="img/8ozjar.png"
+              width="900" height="675" loading="lazy" alt="Homemade jam in a medium jar" />
           </figure>
           <div class="card-body">
             <div class="flex items-baseline justify-between gap-4">
-              <h3 class="card-title font-display text-2xl">Second dish</h3>
-              <p class="grow-0 font-bold text-primary text-lg">$00</p>
+              <h3 class="card-title font-display text-2xl">8 oz</h3>
+              <p class="grow-0 font-bold text-primary text-lg">$10</p>
             </div>
-            <p class="opacity-80">Two lines. What it is, and the one thing in it worth naming.</p>
+            <p class="opacity-80">A great everyday size to enjoy your favorite jam or jelly.</p>
             <div class="card-actions mt-2">
-              <span class="badge badge-outline gap-1"><svg class="size-3.5" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="m2 22 10-10" />
-                  <path d="m16 8-1.17 1.17" />
-                  <path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" />
-                  <path d="m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97" />
-                  <path d="M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62" />
-                  <path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z" />
-                  <path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" />
-                  <path d="m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98" />
-                  <path d="M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28" />
-                  <line x1="2" x2="22" y1="2" y2="22" />
-                </svg> Gluten-free</span>
             </div>
           </div>
         </article>
 
+        <!-- 12 OZ CARD -->
         <article
           class="card bg-base-200 shadow-lg overflow-hidden group transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
           data-reveal>
           <figure class="aspect-[4/3] overflow-hidden">
-            <img class="size-full object-cover transition duration-500 group-hover:scale-105" src="img/dish-risotto.jpg"
-              width="900" height="675" loading="lazy" alt="Saffron risotto with greens in a black cast-iron dish" />
+            <img class="size-full object-cover transition duration-500 group-hover:scale-105" src="img/12ozjar.png"
+              width="900" height="675" loading="lazy" alt="Homemade jam in a large jar" />
           </figure>
           <div class="card-body">
             <div class="flex items-baseline justify-between gap-4">
-              <h3 class="card-title font-display text-2xl">Third dish</h3>
-              <p class="grow-0 font-bold text-primary text-lg">$00</p>
+              <h3 class="card-title font-display text-2xl">12 oz</h3>
+              <p class="grow-0 font-bold text-primary text-lg">$15</p>
             </div>
-            <p class="opacity-80">Two lines. What it is, and the one thing in it worth naming.</p>
+            <p class="opacity-80">A larger jar for sharing with family or enjoying more of your favorite flavor.</p>
             <div class="card-actions mt-2">
-              <span class="badge badge-outline gap-1"><svg class="size-3.5" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path
-                    d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" />
-                </svg> Chef's pick</span>
             </div>
           </div>
         </article>
+
+        <!-- 16 OZ CARD - NEW CARD -->
+        <article
+          class="card bg-base-200 shadow-lg overflow-hidden group transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
+          data-reveal>
+          <figure class="aspect-[4/3] overflow-hidden">
+            <img class="size-full object-cover transition duration-500 group-hover:scale-105" src="img/16ozjar.png"
+              width="900" height="675" loading="lazy" alt="Homemade jam in an extra large jar" />
+          </figure>
+          <div class="card-body">
+            <div class="flex items-baseline justify-between gap-4">
+              <h3 class="card-title font-display text-2xl">16 oz</h3>
+              <p class="grow-0 font-bold text-primary text-lg">$20</p>
+            </div>
+            <p class="opacity-80">Our largest jar, perfect for families and anyone who loves our homemade jams and
+              jellies.</p>
+            <div class="card-actions mt-2">
+            </div>
+          </div>
+        </article>
+
       </div>
     </section>
+
     <!-- ===== END DISHES ===== -->
 
     <!-- ===== STORY ===== -->
@@ -518,8 +537,8 @@
     <div class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
       <div>
         <a class="font-display text-2xl font-bold" href="index.html">Bistro<span class="text-primary">.</span></a>
-        <p class="mt-3 opacity-80 max-w-xs">One line that says what this place is. The same idea as the hero, in fewer
-          words.</p>
+        <p class="mt-3 opacity-80 max-w-xs">We make homemade jams and jellies with quality ingredients, fresh flavors,
+          and affordable prices.</p>
         <div class="flex gap-2 mt-5">
           <!-- A social link needs a name a screen reader can say. The icon is not
                  one. -->
@@ -584,9 +603,6 @@
         <details class="md:max-w-xl">
           <summary class="cursor-pointer link link-hover opacity-80">Photo and video credits</summary>
           <ul class="mt-3 space-y-1 opacity-80">
-            <li>Hero video: <a class="link" href="https://studio.blender.org/projects/spring/"><em>Spring</em></a> by
-              Blender Studio, <a class="link" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Clipped
-              to 5:38–6:50.</li>
             <li>Dining room: <a class="link"
                 href="https://commons.wikimedia.org/wiki/File:Restaurant_in_Place_D%27Youville,_Quebec_City.jpg">Wilfredor</a>,
               Wikimedia Commons, <a class="link" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.
@@ -633,7 +649,7 @@
     </svg></a>
 
   <script src="js/site.js"></script>
-  <script src="js/hero-video.js"></script>
+
 </body>
 
 </html>

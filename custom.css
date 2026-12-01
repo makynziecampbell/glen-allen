@@ -64,3 +64,22 @@ footer {
   background-color: var(--color-secondary);
   color: var(--color-bg);
 }
+
+cursor: url("images/strawber
+ ry-cursor.png") 16 16, pointer;
+
+}
+
+/* STRAWBERRY CURSOR */
+html,
+body,
+body * {
+    cursor: url("./img/berrycursor.png") 8 8, auto !important;
+}
+
+a:hover,
+button:hover {
+    cursor: url("./img/berrycursor.png") 8 8, pointer !important;
+}
+
+
