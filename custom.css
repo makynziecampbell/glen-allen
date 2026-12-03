@@ -44,7 +44,7 @@ html {
 }
 
 body {
-  background-color: var(--color-bg);
+  background-color: var(--color-secondary);
   color: var(--color-dark);
 }
 
@@ -57,29 +57,15 @@ body {
 .hero h1 {
   text-shadow: 2px 2px 5px var(--color-dark);
   font-size: clamp(3rem, 7vw, 95px);
-  color: var(--color-bg);
+  color: var(--color-black);
 }
 
 footer {
   background-color: var(--color-secondary);
-  color: var(--color-bg);
+  color: var(--color-black);
 }
 
 cursor: url("images/strawber
  ry-cursor.png") 16 16, pointer;
 
 }
-
-/* STRAWBERRY CURSOR */
-html,
-body,
-body * {
-    cursor: url("./img/berrycursor.png") 8 8, auto !important;
-}
-
-a:hover,
-button:hover {
-    cursor: url("./img/berrycursor.png") 8 8, pointer !important;
-}
-
-
