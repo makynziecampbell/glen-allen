@@ -5,17 +5,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Glenallen Preserves</title>
-  <meta name="description" content="One sentence about this restaurant. Search results show it; write it." />
+  <meta name="description" content="Homemade jams and jellies in a variety of fruity flavors." />
 
-  <!-- What a link preview shows in a chat. Once you publish, add
-         <meta property="og:image" content="https://you.github.io/your-repo/img/dining-room.jpg" /> -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Glenallen Jam & Jelly" />
-  <meta property="og:description" content="One sentence about this restaurant. Search results show it; write it." />
+  <meta property="og:title" content="Glenallen Preserves" />
+  <meta property="og:description" content="Homemade jams and jellies in a variety of fruity flavors." />
 
-  <!-- Tailwind and daisyUI, no build step. Open this file with Live Server.
-         Tailwind's browser build is for development only; Unit 8 replaces it.
-         Then the font, the tab icon, and your own styles.css last, so it wins. -->
   <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
   <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -29,116 +24,60 @@
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
   <meta name="theme-color" content="#231a22" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="custom.css" </head>
+  <link rel="stylesheet" href="custom.css" />
+</head>
 
 <body class="bg-base-100 text-base-content">
-  <!-- THEME: data-theme on <html>, in every page. Try sunset, night, autumn. -->
+
   <a class="skip-link btn btn-primary" href="#main">Skip to content</a>
 
-  <!-- ===== NAV ===== -->
-  <!-- Centered: the name in the middle, the links split either side.
-         It is on every page: change one, change all. -->
-  <!-- The nav is on each page twice, wide and phone: change one, change all. -->
+  <!-- NAVIGATION -->
   <nav class="navbar nav-over px-4 md:px-8" data-nav-over aria-label="Main">
+
     <div class="navbar-start flex-1 w-auto gap-1">
-      <!-- ===== PHONE MENU ===== -->
+
+      <!-- PHONE MENU -->
       <details class="dropdown lg:hidden">
-        <summary class="btn btn-ghost text-inherit btn-square" aria-label="Site pages"><svg class="size-6"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round" aria-hidden="true">
+        <summary class="btn btn-ghost text-inherit btn-square" aria-label="Site pages">
+          <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M4 5h16" />
             <path d="M4 12h16" />
             <path d="M4 19h16" />
-          </svg></summary>
+          </svg>
+        </summary>
+
         <ul
           class="menu dropdown-content bg-base-100 text-base-content border border-base-content/10 rounded-box z-40 mt-3 w-56 p-2 shadow-xl text-base">
-          <li class="menu-title">Homes</li>
-          <li><a href="index.html" aria-current="page">Home 1</a></li>
-          <li><a href="index-2.html">Home 2</a></li>
-          <li><a href="index-3.html">Home 3</a></li>
-          <li class="menu-title">Pages</li>
-          <li><a href="menu.html">Menu</a></li>
-          <li><a href="visit.html">Visit</a></li>
-          <li><a href="elements.html">Elements</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+
         </ul>
       </details>
-      <!-- ===== END PHONE MENU ===== -->
-      <!-- ===== LINKS, LEFT (wide screens) ===== -->
+
+      <!-- DESKTOP LINKS -->
       <ul class="menu menu-horizontal hidden lg:flex gap-1 text-base">
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="visit.html">Visit</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+
       </ul>
-      <!-- ===== END LINKS, LEFT (wide screens) ===== -->
-      <!-- ===== HOMES MENU (wide screens) ===== -->
-      <!-- Each home page has its own hero. Keep the one you like best
-             as index.html, then delete the rest and this dropdown. -->
-      <details class="dropdown hidden lg:block">
-        <summary class="btn btn-ghost text-inherit text-base font-normal gap-1">Homes <svg class="size-4"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round" aria-hidden="true">
-            <path d="m6 9 6 6 6-6" />
-          </svg></summary>
-        <div
-          class="dropdown-content bg-base-100 text-base-content border border-base-content/10 rounded-box z-40 mt-3 w-[38rem] p-3 shadow-xl">
-          <ul class="grid grid-cols-3 gap-2">
-            <li>
-              <a class="block rounded-box p-2 hover:bg-base-200 focus-visible:bg-base-200" href="index.html"
-                aria-current="page">
-                <img class="aspect-video w-full rounded-field object-cover" src="img/dining-room.jpg" width="1920"
-                  height="1080" loading="lazy" alt="" />
-                <span class="mt-2 block font-semibold">Home 1</span>
-                <span class="block text-sm text-base-content/70">A film of the dining room behind the headline</span>
-              </a>
-            </li>
-            <li>
-              <a class="block rounded-box p-2 hover:bg-base-200 focus-visible:bg-base-200" href="index-2.html">
-                <img class="aspect-video w-full rounded-field object-cover" src="img/kitchen-wide.jpg" width="1920"
-                  height="1080" loading="lazy" alt="" />
-                <span class="mt-2 block font-semibold">Home 2</span>
-                <span class="block text-sm text-base-content/70">Three photos that turn by themselves</span>
-              </a>
-            </li>
-            <li>
-              <a class="block rounded-box p-2 hover:bg-base-200 focus-visible:bg-base-200" href="index-3.html">
-                <img class="aspect-video w-full rounded-field object-cover" src="img/dish-risotto.jpg" width="900"
-                  height="675" loading="lazy" alt="" />
-                <span class="mt-2 block font-semibold">Home 3</span>
-                <span class="block text-sm text-base-content/70">Tonight's specials on a chalkboard beside a
-                  plate</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </details>
-      <!-- ===== END HOMES MENU (wide screens) ===== -->
+
     </div>
+
     <div class="navbar-center">
       <a class="font-display text-2xl md:text-3xl font-bold tracking-tight" href="index.html">
         Glenallen Preserves<span class="text-primary">.</span>
       </a>
     </div>
+
     <div class="navbar-end flex-1 w-auto gap-2">
-      <!-- ===== LINKS, RIGHT (wide screens) ===== -->
-      <ul class="menu menu-horizontal hidden lg:flex gap-1 text-base">
-        <li><a href="elements.html">Elements</a></li>
-      </ul>
-      <!-- ===== END LINKS, RIGHT (wide screens) ===== -->
-      <a class="btn btn-primary btn-sm md:btn-md" href="visit.html#book">Book a table</a>
     </div>
+
   </nav>
-  <!-- ===== END NAV ===== -->
 
-  <!-- ===== HERO ===== -->
-  <!-- YouTube over the photo in styles.css (.hero-poster). data-video is the id
-         from a YouTube URL: swap it, then fix the footer credit. data-start and
-         data-end pick the looped clip, in seconds; 338 to 410 is sunlit. -->
-
-  <!-- ===== HERO ===== -->
+  <!-- HERO -->
   <header data-nav-under class="hero-stage min-h-[80vh] md:min-h-[90vh] grid">
 
-    <!-- Static hero image -->
     <div class="hero-poster">
-      <img src="heroimg.png" alt="Jam and Jelly restaurant" class="absolute inset-0 w-full h-full object-cover" />
+      <img src="heroimg.png" alt="Jam and jelly" class="absolute inset-0 w-full h-full object-cover" />
     </div>
 
     <div class="hero-scrim"></div>
@@ -153,7 +92,7 @@
             <circle cx="12" cy="12" r="10" />
             <path d="M12 6v6l4 2" />
           </svg>
-          Open Wednesday to Sunday
+          Homemade with Care
         </p>
 
         <h1 class="font-display text-6xl md:text-8xl lg:text-9xl font-bold leading-[0.95] tracking-tight mb-8">
@@ -166,9 +105,8 @@
         </p>
 
         <div class="flex flex-col sm:flex-row gap-3 justify-center">
-          <a class="btn btn-primary btn-lg" href="visit.html#book">Book a table</a>
           <a class="btn btn-lg btn-outline text-white border-white/70 hover:bg-white hover:text-black"
-            href="menu.html">Read the menu</a>
+            href="#dishes">View Sizes and Prices</a>
         </div>
 
       </div>
@@ -183,89 +121,23 @@
     </a>
 
   </header>
-  <!-- ===== END HERO ===== -->
-
-  <!-- ===== END HERO ===== -->
 
   <main id="main">
-    <!-- ===== FACTS ===== -->
-    <!-- The three things a hungry person came to find. Keep them above everything
-           else. -->
-    <section class="bg-base-200 border-b border-base-content/10" aria-label="Hours and location">
-      <div
-        class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-current/10">
-        <div class="flex items-center gap-4 px-6 py-7">
-          <span class="grid place-items-center size-11 rounded-full bg-primary/10 text-primary shrink-0"><svg
-              class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10" />
-              <path d="M12 6v6l4 2" />
-            </svg></span>
-          <div>
-            <h2 class="text-xs font-bold uppercase tracking-widest opacity-80">Hours</h2>
-            <p class="text-lg">Wed–Sun, 5–10pm</p>
-          </div>
-        </div>
-        <div class="flex items-center gap-4 px-6 py-7">
-          <span class="grid place-items-center size-11 rounded-full bg-primary/10 text-primary shrink-0"><svg
-              class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path
-                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
-              <circle cx="12" cy="10" r="3" />
-            </svg></span>
-          <div>
-            <h2 class="text-xs font-bold uppercase tracking-widest opacity-80">Find us</h2>
-            <p class="text-lg"><a class="link link-hover" href="visit.html#getting-here">123 Your Street, Your City</a>
-            </p>
-          </div>
-        </div>
-        <div class="flex items-center gap-4 px-6 py-7">
-          <span class="grid place-items-center size-11 rounded-full bg-primary/10 text-primary shrink-0"><svg
-              class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path
-                d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
-            </svg></span>
-          <div>
-            <h2 class="text-xs font-bold uppercase tracking-widest opacity-80">Call</h2>
-            <!-- tel: makes this tap-to-call on a phone. Use it. -->
-            <p class="text-lg"><a class="link link-hover" href="tel:+12165550100">(216) 555-0100</a></p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- ===== END FACTS ===== -->
 
-
-    <!-- ===== DISHES ===== -->
-    <!-- Four jar sizes and prices -->
+    <!-- JAR SIZES AND PRICES -->
     <section id="dishes" class="px-6 py-20 md:py-28 max-w-6xl mx-auto">
 
-      <div class="flex flex-wrap items-end justify-between gap-6 mb-12" data-reveal>
-        <div class="max-w-2xl">
-          <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">This week</p>
-          <h2 class="font-display text-4xl md:text-5xl font-bold mb-4">Sizes and Prices</h2>
-          <p class="text-lg opacity-80">
-            We offer homemade jams and jellies at affordable prices. Each jar is made with
-            care using quality ingredients to give customers a delicious, fresh taste.
-          </p>
-        </div>
-
-        <a class="btn btn-outline" href="menu.html">
-          The whole menu
-          <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14" />
-            <path d="m12 5 7 7-7 7" />
-          </svg>
-        </a>
+      <div class="max-w-2xl">
+        <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Flavor</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-4">Sizes and Prices</h2>
+        <p class="text-lg opacity-80">
+          We offer homemade jams and jellies at affordable prices. Each jar is made with care using quality
+          ingredients to give customers a delicious, fresh taste.
+        </p>
       </div>
 
-      <!-- FOUR JAR SIZE CARDS -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
-        <!-- 4 OZ CARD -->
         <article
           class="card bg-base-200 shadow-lg overflow-hidden group transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
           data-reveal>
@@ -279,12 +151,9 @@
               <p class="grow-0 font-bold text-primary text-lg">$5</p>
             </div>
             <p class="opacity-80">A small jar, perfect for trying a new flavor or giving as a gift.</p>
-            <div class="card-actions mt-2">
-            </div>
           </div>
         </article>
 
-        <!-- 8 OZ CARD -->
         <article
           class="card bg-base-200 shadow-lg overflow-hidden group transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
           data-reveal>
@@ -298,12 +167,9 @@
               <p class="grow-0 font-bold text-primary text-lg">$10</p>
             </div>
             <p class="opacity-80">A great everyday size to enjoy your favorite jam or jelly.</p>
-            <div class="card-actions mt-2">
-            </div>
           </div>
         </article>
 
-        <!-- 12 OZ CARD -->
         <article
           class="card bg-base-200 shadow-lg overflow-hidden group transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
           data-reveal>
@@ -317,12 +183,9 @@
               <p class="grow-0 font-bold text-primary text-lg">$15</p>
             </div>
             <p class="opacity-80">A larger jar for sharing with family or enjoying more of your favorite flavor.</p>
-            <div class="card-actions mt-2">
-            </div>
           </div>
         </article>
 
-        <!-- 16 OZ CARD - NEW CARD -->
         <article
           class="card bg-base-200 shadow-lg overflow-hidden group transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
           data-reveal>
@@ -337,149 +200,67 @@
             </div>
             <p class="opacity-80">Our largest jar, perfect for families and anyone who loves our homemade jams and
               jellies.</p>
-            <div class="card-actions mt-2">
-            </div>
           </div>
         </article>
 
       </div>
     </section>
 
-    <!-- ===== END DISHES ===== -->
-
-    <!-- ===== STORY ===== -->
-    <!-- Text one side, picture the other. On a phone the text comes first. -->
+    <!-- STORY -->
     <section class="bg-base-200">
       <div class="max-w-6xl mx-auto px-6 py-20 md:py-28 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
+
         <div data-reveal="left">
-          <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Since 20XX</p>
+          <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Since 2023</p>
           <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">The part only you can write</h2>
+
           <p class="opacity-80 mb-4 text-lg">
-            A paragraph about the people, not the ambience. Who cooks here, what
-            they cooked before, what they are stubborn about.
+            A paragraph about the people, not the ambience. Who cooks here, what they cooked before, what they are
+            stubborn about.
           </p>
+
           <p class="opacity-80 mb-8">
-            A second paragraph, shorter. End on something specific: a supplier, a
-            grandmother, a piece of equipment nobody else has.
+            A second paragraph, shorter. End on something specific: a supplier, a grandmother, a piece of equipment
+            nobody else has.
           </p>
-          <!-- Three numbers you can defend, or delete this. data-count makes
-                 each one count up to itself the first time it is seen. -->
+
           <dl class="grid grid-cols-3 gap-4 border-t border-base-content/10 pt-6">
             <div>
               <dt class="text-sm opacity-80">Years open</dt>
-              <dd class="font-display text-3xl font-bold text-primary" data-count>00</dd>
+              <dd class="font-display text-3xl font-bold text-primary" data-count>03</dd>
             </div>
             <div>
               <dt class="text-sm opacity-80">Local farms</dt>
               <dd class="font-display text-3xl font-bold text-primary" data-count>00</dd>
             </div>
-            <div>
-              <dt class="text-sm opacity-80">Seats</dt>
-              <dd class="font-display text-3xl font-bold text-primary" data-count>00</dd>
-            </div>
           </dl>
         </div>
+
         <figure class="relative" data-reveal="right">
           <img class="rounded-box shadow-2xl w-full aspect-[4/5] object-cover" src="img/kitchen.jpg" width="800"
-            height="1000" loading="lazy" alt="A cook plating seafood on the pass in a small, busy kitchen" />
-          <!-- The caption crosses the picture's edge on purpose. Keep the
-                 overlap. -->
+            height="1000" loading="lazy" alt="A kitchen" />
           <figcaption
             class="absolute -bottom-6 left-6 right-6 md:right-auto md:-left-8 card bg-base-100 shadow-xl p-5 max-w-xs">
             <p class="font-display italic text-lg leading-snug">"A sentence the head chef would actually say."</p>
             <p class="text-sm opacity-80 mt-2">— Their name, head chef</p>
           </figcaption>
         </figure>
+
       </div>
     </section>
-    <!-- ===== END STORY ===== -->
 
-    <!-- ===== Jam CAROUSEL ===== -->
-    <!-- Swipe it, scroll it, or use the arrows. One <figure> per slide: add,
-           remove or reorder them. js/site.js adds the arrows and the dots. -->
-    <section class="py-20 md:py-28" aria-labelledby="room-title">
+    <!-- JAM FLAVORS -->
+    <section class="py-20 md:py-28" aria-labelledby="jam-title">
       <div class="max-w-6xl mx-auto px-6" data-carousel>
+
         <div class="flex flex-wrap items-end justify-between gap-6 mb-10" data-reveal>
           <div class="max-w-2xl">
             <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Flavor</p>
-            <h2 id="room-title" class="font-display text-4xl md:text-5xl font-bold mb-4">Our Jam Flavors</h2>
+            <h2 id="jam-title" class="font-display text-4xl md:text-5xl font-bold mb-4">Our Jam Flavors</h2>
             <p class="text-lg opacity-80">Discover our lineup of homemade jam flavors, made with real fruit and classic
               recipes.</p>
           </div>
-          <div class="flex items-center gap-2" data-carousel-controls hidden>
-            <button class="btn btn-circle btn-outline" type="button" data-prev aria-label="Previous"><svg class="size-5"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round" aria-hidden="true">
-                <path d="m15 18-6-6 6-6" />
-              </svg></button>
-            <button class="btn btn-circle btn-outline" type="button" data-next aria-label="Next"><svg class="size-5"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                stroke-linejoin="round" aria-hidden="true">
-                <path d="m9 18 6-6-6-6" />
-              </svg></button>
-          </div>
-        </div>
-        <div class="carousel gap-6 w-full" tabindex="0" role="group" aria-roledescription="carousel"
-          aria-label="Photographs of the restaurant">
-          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/blueberryjam.jpg" width="1920"
-              height="1080" loading="lazy" alt="The main dining room, set for dinner" />
-            <figcaption class="mt-3 text-sm opacity-80">Blueberry
-            </figcaption>
-          </figure>
-          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/strawberryjam.jpg" width="800"
-              height="1000" loading="lazy" alt="A cook plating seafood on the pass" />
-            <figcaption class="mt-3 text-sm opacity-80">Strawberry</figcaption>
-          </figure>
-          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/raspberryjam.jpg" width="1200"
-              height="900" loading="lazy" alt="The back room: one long table lined with wine racks" />
-            <figcaption class="mt-3 text-sm opacity-80">Raspberry</figcaption>
-          </figure>
-          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/sfraspberryjam.jpg" width="900"
-              height="675" loading="lazy" alt="Saffron risotto in a cast-iron dish" />
-            <figcaption class="mt-3 text-sm opacity-80">Seedless Raspberry</figcaption>
-          </figure>
-          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/blackberryjam.jpg" width="1200"
-              height="900" loading="lazy" alt="A plated millefeuille with a scoop of ice cream" />
-            <figcaption class="mt-3 text-sm opacity-80">Blackberry</figcaption>
-          </figure>
-          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/peachcobblerjam.jpg"
-              width="900" height="675" loading="lazy" alt="Spaghetti in tomato sauce under rocket" />
-            <figcaption class="mt-3 text-sm opacity-80">Peach Cobbler</figcaption>
-          </figure>
-          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/sfstrawberryjam.jpg"
-              width="900" height="675" loading="lazy" alt="Spaghetti in tomato sauce under rocket" />
-            <figcaption class="mt-3 text-sm opacity-80">Sugar Free Strawberry</figcaption>
-          </figure>
-        </div>
-        <div class="flex justify-center gap-2 mt-8" data-dots></div>
-      </div>
-    </section>
-    <!-- ===== END CAROUSEL ===== -->
 
-    <!-- ===== JELLY FLAVORS CAROUSEL ===== -->
-    <section class="py-20 md:py-28" aria-labelledby="room-title">
-      <div class="max-w-6xl mx-auto px-6" data-carousel>
-
-        <!-- Section Heading -->
-        <div class="flex flex-wrap items-end justify-between gap-6 mb-10" data-reveal>
-          <div class="max-w-2xl">
-            <h2 id="room-title" class="font-display text-4xl md:text-5xl font-bold mb-4">
-              Our Jelly Flavors
-            </h2>
-            <p class="text-lg opacity-80">
-              Explore our smooth, homemade jelly flavors, made from real fruit juice for a
-              bright, sweet spread.
-            </p>
-          </div>
-
-          <!-- Carousel Arrows -->
           <div class="flex items-center gap-2" data-carousel-controls hidden>
             <button class="btn btn-circle btn-outline" type="button" data-prev aria-label="Previous">
               <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -487,7 +268,6 @@
                 <path d="m15 18-6-6 6-6" />
               </svg>
             </button>
-
             <button class="btn btn-circle btn-outline" type="button" data-next aria-label="Next">
               <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -497,111 +277,183 @@
           </div>
         </div>
 
-        <!-- Carousel Images -->
         <div class="carousel gap-6 w-full" tabindex="0" role="group" aria-roledescription="carousel"
-          aria-label="Photographs of our jelly flavors">
+          aria-label="Photographs of our jam flavors">
 
-          <!-- Apple Pie -->
           <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box w-full aspect-[4/5] object-cover shadow-lg" src="img/applepiejelly.png" width="800"
-              height="1000" loading="lazy" alt="Apple Pie Jelly" />
-            <figcaption class="mt-3 text-sm opacity-80">
-              Apple Pie
-            </figcaption>
+            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/blueberryjam.jpg" width="1920"
+              height="1080" loading="lazy" alt="Blueberry jam" />
+            <figcaption class="mt-3 text-sm opacity-80">Blueberry</figcaption>
           </figure>
 
-          <!-- Strawberry -->
           <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box w-full aspect-[4/5] object-cover shadow-lg" src="img/strawberryjelly.jpeg"
-              width="800" height="1000" loading="lazy" alt="Strawberry Jelly" />
-            <figcaption class="mt-3 text-sm opacity-80">
-              Strawberry
-            </figcaption>
+            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/strawberryjam.jpg" width="800"
+              height="1000" loading="lazy" alt="Strawberry jam" />
+            <figcaption class="mt-3 text-sm opacity-80">Strawberry</figcaption>
           </figure>
 
-          <!-- Grape -->
           <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box w-full aspect-[4/5] object-cover shadow-lg" src="img/grapejelly.jpg" width="800"
-              height="1000" loading="lazy" alt="Grape Jelly" />
-            <figcaption class="mt-3 text-sm opacity-80">
-              Grape
-            </figcaption>
+            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/raspberryjam.jpg" width="1200"
+              height="900" loading="lazy" alt="Raspberry jam" />
+            <figcaption class="mt-3 text-sm opacity-80">Raspberry</figcaption>
           </figure>
 
-          <!-- Sugar Free Grape -->
           <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
-            <img class="rounded-box w-full aspect-[4/5] object-cover shadow-lg" src="img/sfgrapejelly.jpg" width="800"
-              height="1000" loading="lazy" alt="Sugar Free Grape Jelly" />
-            <figcaption class="mt-3 text-sm opacity-80">
-              Sugar Free Grape
-            </figcaption>
+            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/sfraspberryjam.jpg" width="900"
+              height="675" loading="lazy" alt="Seedless raspberry jam" />
+            <figcaption class="mt-3 text-sm opacity-80">Seedless Raspberry</figcaption>
+          </figure>
+
+          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
+            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/blackberryjam.jpg" width="1200"
+              height="900" loading="lazy" alt="Blackberry jam" />
+            <figcaption class="mt-3 text-sm opacity-80">Blackberry</figcaption>
+          </figure>
+
+          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
+            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/peachcobblerjam.jpg"
+              width="900" height="675" loading="lazy" alt="Peach cobbler jam" />
+            <figcaption class="mt-3 text-sm opacity-80">Peach Cobbler</figcaption>
+          </figure>
+
+          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
+            <img class="rounded-box aspect-[4/5] w-full object-cover shadow-lg" src="img/sfstrawberryjam.jpg"
+              width="900" height="675" loading="lazy" alt="Sugar free strawberry jam" />
+            <figcaption class="mt-3 text-sm opacity-80">Sugar Free Strawberry</figcaption>
           </figure>
 
         </div>
 
-        <!-- Carousel Dots -->
         <div class="flex justify-center gap-2 mt-8" data-dots></div>
-
       </div>
     </section>
 
-    <!-- ===== PRIVATE ===== -->
-    <!-- The second reason to visit. No events? Make it yours, or delete it. -->
+    <!-- JELLY FLAVORS -->
+    <section class="py-20 md:py-28" aria-labelledby="jelly-title">
+      <div class="max-w-6xl mx-auto px-6" data-carousel>
+
+        <div class="flex flex-wrap items-end justify-between gap-6 mb-10" data-reveal>
+          <div class="max-w-2xl">
+            <h2 id="jelly-title" class="font-display text-4xl md:text-5xl font-bold mb-4">Our Jelly Flavors</h2>
+            <p class="text-lg opacity-80">
+              Explore our smooth, homemade jelly flavors, made from real fruit juice for a bright, sweet spread.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2" data-carousel-controls hidden>
+            <button class="btn btn-circle btn-outline" type="button" data-prev aria-label="Previous">
+              <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <button class="btn btn-circle btn-outline" type="button" data-next aria-label="Next">
+              <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel gap-6 w-full" tabindex="0" role="group" aria-roledescription="carousel"
+          aria-label="Photographs of our jelly flavors">
+
+          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
+            <img class="rounded-box w-full aspect-[4/5] object-cover shadow-lg" src="img/applepiejelly.png" width="800"
+              height="1000" loading="lazy" alt="Apple pie jelly" />
+            <figcaption class="mt-3 text-sm opacity-80">Apple Pie</figcaption>
+          </figure>
+
+          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
+            <img class="rounded-box w-full aspect-[4/5] object-cover shadow-lg" src="img/strawberryjelly.jpeg"
+              width="800" height="1000" loading="lazy" alt="Strawberry jelly" />
+            <figcaption class="mt-3 text-sm opacity-80">Strawberry</figcaption>
+          </figure>
+
+          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
+            <img class="rounded-box w-full aspect-[4/5] object-cover shadow-lg" src="img/grapejelly.jpg" width="800"
+              height="1000" loading="lazy" alt="Grape jelly" />
+            <figcaption class="mt-3 text-sm opacity-80">Grape</figcaption>
+          </figure>
+
+          <figure class="carousel-item flex-col w-[80%] sm:w-[45%] md:w-[calc((100%-3rem)/3)]">
+            <img class="rounded-box w-full aspect-[4/5] object-cover shadow-lg" src="img/sfgrapejelly.jpg" width="800"
+              height="1000" loading="lazy" alt="Sugar free grape jelly" />
+            <figcaption class="mt-3 text-sm opacity-80">Sugar Free Grape</figcaption>
+          </figure>
+
+        </div>
+
+        <div class="flex justify-center gap-2 mt-8" data-dots></div>
+      </div>
+    </section>
+
+    <!-- JAM MAKING PROCESS -->
     <section class="max-w-6xl mx-auto px-6 pt-28 pb-20 md:py-28 grid grid-cols-1 md:grid-cols-5 gap-10 items-center">
+
       <div class="md:col-span-3 grid grid-cols-2 gap-4" data-reveal="left">
         <img class="rounded-box col-span-2 aspect-[16/9] w-full object-cover shadow-lg" src="img/bar.jpg" width="1200"
-          height="900" loading="lazy" alt="The back room: one long table set for a group, lined with wine racks" />
+          height="900" loading="lazy" alt="Jam making space" />
         <img class="rounded-box aspect-square w-full object-cover shadow-lg" src="img/dessert.jpg" width="1200"
-          height="900" loading="lazy" alt="A plated millefeuille with a scoop of ice cream" />
+          height="900" loading="lazy" alt="Homemade preserves" />
         <div class="rounded-box aspect-square bg-primary text-primary-content p-6 flex flex-col justify-end">
           <p class="font-display text-4xl font-bold" data-count>00</p>
           <p>guests at one table</p>
         </div>
       </div>
+
       <div class="md:col-span-2" data-reveal="right">
         <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Glenallen Preserves</p>
-        <h2 class="font-display text-4xl font-bod mb-6">From Fresh Fruit to Homemade Jam</h2>
-        <p class="opacity-80 mb-6">Fresh fruit is cooked on the stove until it begins to boil. Sugar, butter, and pectin
-          are added, and the mixture is stirred in a special jam-making kettle until it reaches the right consistency.
-          The finished jam is poured into jars, sealed with lids, and placed in a boiling water bath to complete the
-          canning process. Once ready, the jars are labeled and made available for purchase, ready to be enjoyed at
-          home!
-        </p>
-        <ul class="space-y-3 mb-8">
-          <li class="flex gap-3"><svg class="size-5 text-primary shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20 6 9 17l-5-5" />
-            </svg> Sugar Free options</li>
-          <li class="flex gap-3"><svg class="size-5 text-primary shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20 6 9 17l-5-5" />
-            </svg> Gluten Free </li>
-          <li class="flex gap-3"><svg class="size-5 text-primary shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20 6 9 17l-5-5" />
-            </svg> Variety of Flavors and sizes</li>
-        </ul>
-        <a class="link link-primary font-semibold inline-flex items-center gap-2" href="visit.html#book">Ask about the
-          back room <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14" />
-            <path d="m12 5 7 7-7 7" />
-          </svg></a>
-      </div>
-    </section>
-    <!-- ===== END PRIVATE ===== -->
+        <h2 class="font-display text-4xl mb-6">From Fresh Fruit to Homemade Jam</h2>
 
-    <!-- ===== QUOTE ===== -->
-    <!-- One real review with a name on it. -->
+        <p class="opacity-80 mb-6">
+          Fresh fruit is cooked on the stove until it begins to boil. Sugar, butter, and pectin are added, and the
+          mixture is stirred in a special jam-making kettle until it reaches the right consistency. The finished jam is
+          poured into jars, sealed with lids, and placed in a boiling water bath to complete the canning process. Once
+          ready, the jars are labeled and made available for purchase, ready to be enjoyed at home!
+        </p>
+
+        <ul class="space-y-3 mb-8">
+          <li class="flex gap-3">
+            <svg class="size-5 text-primary shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
+            Sugar Free options
+          </li>
+          <li class="flex gap-3">
+            <svg class="size-5 text-primary shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
+            Gluten Free
+          </li>
+          <li class="flex gap-3">
+            <svg class="size-5 text-primary shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
+            Variety of Flavors and sizes
+          </li>
+        </ul>
+
+      </div>
+
+    </section>
+
+    <!-- QUOTE -->
     <section class="bg-base-200 px-6 py-20 md:py-28">
       <figure class="max-w-3xl mx-auto text-center" data-reveal="zoom">
-        <span class="inline-block text-primary mb-6"><svg class="size-10" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <span class="inline-block text-primary mb-6">
+          <svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path
               d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" />
             <path
               d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" />
-          </svg></span>
+          </svg>
+        </span>
         <blockquote>
           <p class="font-display text-3xl md:text-4xl italic leading-snug mb-6">
             One real sentence somebody actually said about this place.
@@ -610,80 +462,64 @@
         <figcaption class="opacity-80">— Their name, <cite>where it was published</cite></figcaption>
       </figure>
     </section>
-    <!-- ===== END QUOTE ===== -->
 
-    <!-- ===== THE ASK ===== -->
-    <!-- The same ask as the hero, not a new one. -->
+    <!-- FINAL SECTION -->
     <section class="bg-primary text-primary-content px-6 py-20 md:py-24">
       <div class="max-w-3xl mx-auto text-center" data-reveal>
-        <h2 class="font-display text-3xl md:text-5xl font-bold mb-6">Come and eat</h2>
-        <p class="mb-8 text-lg">One sentence. Reservations, walk-ins, or both — say which.</p>
-        <a class="btn btn-lg btn-neutral" href="visit.html#book">Book a table</a>
+        <h2 class="font-display text-3xl md:text-5xl font-bold mb-6">Enjoy Homemade Jams and Jellies</h2>
+        <p class="mb-8 text-lg">Find your favorite flavor and choose the perfect jar size for your home.</p>
+
       </div>
     </section>
-    <!-- ===== END THE ASK ===== -->
+
   </main>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="bg-base-300 text-base-content">
-    <div class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+  <!-- FOOTER -->
+  < <footer class="bg-base-300 text-base-content">
+
+    <div class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- FIRST SECTION -->
       <div>
-        <a class="font-display text-2xl font-bold" href="index.html">Bistro<span class="text-primary">.</span></a>
-        <p class="mt-3 opacity-80 max-w-xs">We make homemade jams and jellies with quality ingredients, fresh flavors,
-          and affordable prices.</p>
+        <a class="font-display text-2xl font-bold" href="index.html">
+          Glenallen Preserves<span class="text-primary">.</span>
+        </a>
+
+        <p class="mt-3 opacity-80 max-w-xs">
+          We make homemade jams and jellies with quality ingredients, fresh flavors, and affordable prices.
+        </p>
+
         <div class="flex gap-2 mt-5">
-          <!-- A social link needs a name a screen reader can say. The icon is not
-                 one. -->
-          <a class="btn btn-ghost btn-square btn-sm" href="https://www.instagram.com/" aria-label="Instagram"><svg
-              class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <a class="btn btn-ghost btn-square btn-sm" href="https://www.instagram.com/" aria-label="Instagram">
+            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
               <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
               <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-            </svg></a>
-          <a class="btn btn-ghost btn-square btn-sm" href="https://www.facebook.com/" aria-label="Facebook"><svg
-              class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            </svg>
+          </a>
+
+          <a class="btn btn-ghost btn-square btn-sm" href="https://www.facebook.com/" aria-label="Facebook">
+            <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-            </svg></a>
+            </svg>
+          </a>
         </div>
       </div>
-      <nav aria-label="Footer">
-        <h2 class="footer-title">Pages</h2>
-        <ul class="space-y-2">
-          <li><a class="link link-hover" href="index.html">Home</a></li>
-          <li><a class="link link-hover" href="menu.html">Menu</a></li>
-          <li><a class="link link-hover" href="visit.html">Visit</a></li>
-          <li><a class="link link-hover" href="visit.html#book">Book a table</a></li>
-        </ul>
-      </nav>
+
+      <!-- SECOND SECTION -->
       <div>
-        <h2 class="footer-title">Find us</h2>
-        <address class="not-italic space-y-2">
-          <p>123 Your Street, Your City</p>
-          <p><a class="link link-hover" href="tel:+12165550100">(216) 555-0100</a></p>
-          <p><a class="link link-hover" href="mailto:hello@example.com">hello@example.com</a></p>
-          <p class="opacity-80">Wed–Sun, 5–10pm</p>
-        </address>
-      </div>
-      <!-- ===== NEWSLETTER ===== -->
-      <!-- Says thank you without sending (data-demo). Point action
-             at a real service and delete data-demo, or delete this block. -->
-      <form data-demo>
-        <h2 class="footer-title">The weekly menu, by email</h2>
-        <label class="sr-only" for="news-email">Email address</label>
-        <div class="join w-full">
-          <input class="input join-item w-full" type="email" id="news-email" name="email" required autocomplete="email"
-            placeholder="you@example.com" />
-          <button class="btn btn-primary join-item" type="submit">Sign up</button>
-        </div>
-        <p class="text-sm opacity-80 mt-2">One email a week. Nothing else.</p>
-        <p data-sent hidden role="status" tabindex="-1" class="text-sm mt-2 font-semibold">Thanks — you are on the list.
+        <h2 class="footer-title">Glenallen Preserves</h2>
+        <p class="opacity-80">
+          Homemade jams and jellies in a variety of flavors and sizes.
         </p>
-      </form>
-      <!-- ===== END NEWSLETTER ===== -->
+      </div>
+
     </div>
-    <!----Strawberry cursor-->
+
+
+
+    <!-- STRAWBERRY CURSOR -->
     <style>
       html,
       body,
@@ -693,22 +529,24 @@
         cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><text y='24' font-size='24'>🍓</text></svg>") 16 16, auto !important;
       }
     </style>
-    </head>
-    <!-- ===== CREDITS ===== -->
-    <!-- Creator, source, license and changes for every borrowed thing.
-           Swap a picture, swap its line. Can't write the line? Don't use it. -->
+
+    <!-- CREDITS -->
     <div class="border-t border-base-content/10">
       <div
         class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row md:items-start md:justify-between gap-4 text-sm">
-        <p class="opacity-80">© <span data-year>20XX</span> Your restaurant. Built with daisyUI and Tailwind CSS; icons
-          by Lucide.</p>
+        <p class="opacity-80">© <span data-year>2026</span> Glenallen Preserves. Built with dais
+          yUI and Tailwind CSS;
+          icons by Lucide.</p>
+
         <details class="md:max-w-xl">
           <summary class="cursor-pointer link link-hover opacity-80">Photo and video credits</summary>
           <ul class="mt-3 space-y-1 opacity-80">
             <li>Dining room: <a class="link"
                 href="https://commons.wikimedia.org/wiki/File:Restaurant_in_Place_D%27Youville,_Quebec_City.jpg">Wilfredor</a>,
+
               Wikimedia Commons, <a class="link" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.
               Cropped.</li>
+
             <li>Pasta: <a class="link" href="https://commons.wikimedia.org/wiki/File:Spaghetti_dish.jpg">jeuwre</a>,
               Wikimedia Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA
                 3.0</a>. Cropped.</li>
@@ -718,47 +556,39 @@
                 4.0</a>. Cropped.</li>
             <li>Risotto: <a class="link"
                 href="https://commons.wikimedia.org/wiki/File:Saffron_risotto_at_Deliberi_Jumbo.jpg">JIP</a>, Wikimedia
-              Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped.
+              Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+              Cropped.
             </li>
             <li>Kitchen: <a class="link"
-                href="https://commons.wikimedia.org/wiki/File:Chef_plating.jpg">stu_spivack</a>, Wikimedia Commons, <a
-                class="link" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Cropped.</li>
-            <li>Back room: <a class="link"
-                href="https://commons.wikimedia.org/wiki/File:Le_Brazier_Wine_Bar_-_salle.jpg">Benoît Prieur</a>,
+                href="https://commons.wikimedia.org/wiki/File:Chef_plating.jpg">stu_spivack</a>,
+              Wikimedia Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA
+                2.0</a>.
+              Cropped.</li>
+            <li>Back room: <a class="link" href="https://commons.wikimedia.
+org/wiki/File:Le_Brazier_Wine_Bar_-_salle.jpg">Benoît Prieur</a>,
               Wikimedia Commons, <a class="link" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.
               Cropped.</li>
             <li>Dessert: <a class="link"
                 href="https://commons.wikimedia.org/wiki/File:Restaurant_-_Dessert_(millefeuilles).jpg">Gzen92</a>,
               Wikimedia Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA
                 4.0</a>. Cropped.</li>
-            <li>Map: © <a class="link" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.
-            </li>
           </ul>
         </details>
       </div>
     </div>
-    <!-- ===== END CREDITS ===== -->
-  </footer>
-  <!-- ===== END FOOTER ===== -->
 
-  <!-- ===== BACK TO TOP ===== -->
-  <!-- Hidden until js/site.js shows it, once you have scrolled. -->
-  <a class="to-top" href="#top" data-to-top hidden aria-label="Back to top"><svg class="size-5" viewBox="0 0 24 24"
-      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-      aria-hidden="true">
-      <path d="m5 12 7-7 7 7" />
-      <path d="M12 19V5" />
-    </svg></a>
+    </footer>
 
-  lled. -->
-  <a class="to-top" href="#top" data-to-top hidden ar ia-abel="Backto top"><svg class="size-5" viewBox="0 0 24 24"
-      fill="none" stroke="currentColor" stroe-width=2" stroke-linecap="round" stroke-linejoin="round"
-      aria-hidden="true">
-      <path d="m5  7-7 7 7" />
-      <path d="M12 19V5" />
-    </svg></a>
+    <!-- BACK TO TOP -->
+    <a class="to-top" href="#top" data-to-top hidden aria-label="Back to top">
+      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </svg>
+    </a>
 
-  <script src="js/site.js"></script>
+    <script src="js/site.js"></script>
 
 </body>
 
