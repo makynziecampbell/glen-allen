@@ -21,7 +21,7 @@
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Inter:wght@400..700&display=swap"
     rel="stylesheet" />
 
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="img/jamicon.jpg" type="image/svg+xml" />
   <meta name="theme-color" content="#231a22" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="custom.css" />
@@ -30,7 +30,6 @@
 <body class="bg-base-100 text-base-content">
 
   <a class="skip-link btn btn-primary" href="#main">Skip to content</a>
-
   <!-- NAVIGATION -->
   <nav class="navbar nav-over px-4 md:px-8" data-nav-over aria-label="Main">
 
@@ -63,8 +62,14 @@
     </div>
 
     <div class="navbar-center">
-      <a class="font-display text-2xl md:text-3xl font-bold tracking-tight" href="index.html">
-        Glenallen Preserves<span class="text-primary">.</span>
+      <a class="flex items-center gap-3 font-display text-2xl md:text-3xl font-bold tracking-tight" href="index.html">
+
+        <img src="img/jamicon.jpg" alt="Glenallen Preserves Logo" class="h-12 w-12 object-contain">
+
+        <span>
+          Glenallen Preserves<span class="text-primary">.</span>
+        </span>
+
       </a>
     </div>
 
@@ -77,7 +82,7 @@
   <header data-nav-under class="hero-stage min-h-[80vh] md:min-h-[90vh] grid">
 
     <div class="hero-poster">
-      <img src="heroimg.png" alt="Jam and jelly" class="absolute inset-0 w-full h-full object-cover" />
+      <img src="img/heroimg.png" alt="Jam and jelly" class="absolute inset-0 w-full h-full object-cover" />
     </div>
 
     <div class="hero-scrim"></div>
@@ -212,16 +217,19 @@
 
         <div data-reveal="left">
           <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Since 2023</p>
-          <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">The part only you can write</h2>
+          <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">Our Story</h2>
 
           <p class="opacity-80 mb-4 text-lg">
-            A paragraph about the people, not the ambience. Who cooks here, what they cooked before, what they are
-            stubborn about.
+            Glenallen Preserves was created with a love for homemade jams and the tradition of making food from fresh
+            ingredients. Each batch is carefully prepared using fresh fruit and quality ingredients, with attention
+            given to every step of the process. We believe homemade jam should be simple, flavorful, and something
+            everyone can enjoy.
+
           </p>
 
           <p class="opacity-80 mb-8">
-            A second paragraph, shorter. End on something specific: a supplier, a grandmother, a piece of equipment
-            nobody else has.
+            From choosing the fruit to sealing each jar, we take pride in making every batch. Our goal is to bring
+            homemade flavors into your kitchen and create jams that can be enjoyed with family and friends.
           </p>
 
           <dl class="grid grid-cols-3 gap-4 border-t border-base-content/10 pt-6">
@@ -230,19 +238,24 @@
               <dd class="font-display text-3xl font-bold text-primary" data-count>03</dd>
             </div>
             <div>
-              <dt class="text-sm opacity-80">Local farms</dt>
-              <dd class="font-display text-3xl font-bold text-primary" data-count>00</dd>
+              <dt class="text-sm opacity-80">Jam Flavors </dt>
+              <dd class="font-display text-3xl font-bold text-primary" data-count>07</dd>
+            </div>
+            <div>
+              <dt class="text-sm opacity-80">Jelly Flavors </dt>
+              <dd class="font-display text-3xl font-bold text-primary" data-count>04</dd>
             </div>
           </dl>
         </div>
 
         <figure class="relative" data-reveal="right">
-          <img class="rounded-box shadow-2xl w-full aspect-[4/5] object-cover" src="img/kitchen.jpg" width="800"
+          <img class="rounded-box shadow-2xl w-full aspect-[4/5] object-cover" src="img/womaninkitchen.png" width="800"
             height="1000" loading="lazy" alt="A kitchen" />
           <figcaption
             class="absolute -bottom-6 left-6 right-6 md:right-auto md:-left-8 card bg-base-100 shadow-xl p-5 max-w-xs">
-            <p class="font-display italic text-lg leading-snug">"A sentence the head chef would actually say."</p>
-            <p class="text-sm opacity-80 mt-2">— Their name, head chef</p>
+            <p class="font-display italic text-lg leading-snug">"The jam knows what to do. We're just here to guide it
+              along."</p>
+            <p class="text-sm opacity-80 mt-2">— Karen Wahl</p>
           </figcaption>
         </figure>
 
@@ -393,14 +406,13 @@
     <section class="max-w-6xl mx-auto px-6 pt-28 pb-20 md:py-28 grid grid-cols-1 md:grid-cols-5 gap-10 items-center">
 
       <div class="md:col-span-3 grid grid-cols-2 gap-4" data-reveal="left">
-        <img class="rounded-box col-span-2 aspect-[16/9] w-full object-cover shadow-lg" src="img/bar.jpg" width="1200"
-          height="900" loading="lazy" alt="Jam making space" />
-        <img class="rounded-box aspect-square w-full object-cover shadow-lg" src="img/dessert.jpg" width="1200"
+        <img class="rounded-box col-span-2 aspect-[16/9] w-full object-cover shadow-lg" src="img/freshfruit.png"
+          width="1200" height="900" loading="lazy" alt="Jam making space" />
+        <img class="rounded-box aspect-square w-full object-cover shadow-lg" src="img/spooningjam.jpg" width="1200"
           height="900" loading="lazy" alt="Homemade preserves" />
-        <div class="rounded-box aspect-square bg-primary text-primary-content p-6 flex flex-col justify-end">
-          <p class="font-display text-4xl font-bold" data-count>00</p>
-          <p>guests at one table</p>
-        </div>
+        <img class="rounded-box aspect-square w-full object-cover shadow-lg" src="img/jaminjars.png" width="1200"
+          height="900" loading="lazy" alt="Fresh Fruit" />
+      </div>
       </div>
 
       <div class="md:col-span-2" data-reveal="right">
@@ -420,7 +432,7 @@
               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 6 9 17l-5-5" />
             </svg>
-            Sugar Free options
+            Sugar Free Options
           </li>
           <li class="flex gap-3">
             <svg class="size-5 text-primary shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -434,7 +446,7 @@
               stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 6 9 17l-5-5" />
             </svg>
-            Variety of Flavors and sizes
+            Variety of Flavors and Sizes
           </li>
         </ul>
 
@@ -456,19 +468,20 @@
         </span>
         <blockquote>
           <p class="font-display text-3xl md:text-4xl italic leading-snug mb-6">
-            One real sentence somebody actually said about this place.
+            Absolutely awesome jams! I ended up putting my jam on everything and used it up the week I got it. Can’t
+            wait to buy some more.
           </p>
         </blockquote>
-        <figcaption class="opacity-80">— Their name, <cite>where it was published</cite></figcaption>
+        <figcaption class="opacity-80">— Alice <cite>from New York</cite></figcaption>
       </figure>
     </section>
 
     <!-- FINAL SECTION -->
     <section class="bg-primary text-primary-content px-6 py-20 md:py-24">
       <div class="max-w-3xl mx-auto text-center" data-reveal>
-        <h2 class="font-display text-3xl md:text-5xl font-bold mb-6">Enjoy Homemade Jams and Jellies</h2>
-        <p class="mb-8 text-lg">Find your favorite flavor and choose the perfect jar size for your home.</p>
-
+        <h2 class="font-display text-3xl md:text-5xl font-bold mb-6 rainbow-hover">Enjoy Homemade Jams and Jellies</h2>
+        <p class="mb-8 text-lg rainbow-hover">Find your favorite flavor and choose the perfect jar size for your home.
+        </p>
       </div>
     </section>
 
@@ -537,43 +550,6 @@
         <p class="opacity-80">© <span data-year>2026</span> Glenallen Preserves. Built with dais
           yUI and Tailwind CSS;
           icons by Lucide.</p>
-
-        <details class="md:max-w-xl">
-          <summary class="cursor-pointer link link-hover opacity-80">Photo and video credits</summary>
-          <ul class="mt-3 space-y-1 opacity-80">
-            <li>Dining room: <a class="link"
-                href="https://commons.wikimedia.org/wiki/File:Restaurant_in_Place_D%27Youville,_Quebec_City.jpg">Wilfredor</a>,
-
-              Wikimedia Commons, <a class="link" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.
-              Cropped.</li>
-
-            <li>Pasta: <a class="link" href="https://commons.wikimedia.org/wiki/File:Spaghetti_dish.jpg">jeuwre</a>,
-              Wikimedia Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA
-                3.0</a>. Cropped.</li>
-            <li>Salmon: <a class="link"
-                href="https://commons.wikimedia.org/wiki/File:DSCF0412_Seared_salmon_fillet_topped_with_saut%C3%A9ed_shrimp_served_with_creamed_spinach_and_a_side_salad.jpg">PattayaPatrol</a>,
-              Wikimedia Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA
-                4.0</a>. Cropped.</li>
-            <li>Risotto: <a class="link"
-                href="https://commons.wikimedia.org/wiki/File:Saffron_risotto_at_Deliberi_Jumbo.jpg">JIP</a>, Wikimedia
-              Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
-              Cropped.
-            </li>
-            <li>Kitchen: <a class="link"
-                href="https://commons.wikimedia.org/wiki/File:Chef_plating.jpg">stu_spivack</a>,
-              Wikimedia Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA
-                2.0</a>.
-              Cropped.</li>
-            <li>Back room: <a class="link" href="https://commons.wikimedia.
-org/wiki/File:Le_Brazier_Wine_Bar_-_salle.jpg">Benoît Prieur</a>,
-              Wikimedia Commons, <a class="link" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.
-              Cropped.</li>
-            <li>Dessert: <a class="link"
-                href="https://commons.wikimedia.org/wiki/File:Restaurant_-_Dessert_(millefeuilles).jpg">Gzen92</a>,
-              Wikimedia Commons, <a class="link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA
-                4.0</a>. Cropped.</li>
-          </ul>
-        </details>
       </div>
     </div>
 
@@ -589,7 +565,80 @@ org/wiki/File:Le_Brazier_Wine_Bar_-_salle.jpg">Benoît Prieur</a>,
     </a>
 
     <script src="js/site.js"></script>
+    <!-- SPINNING SIDEBAR JAM & RAINBOW HOVER -->
+    <style>
+      #sidebar-jam {
+        position: fixed;
+        right: 20px;
+        bottom: 60px;
+        width: 280px;
+        z-index: 1000;
+        user-select: none;
+      }
 
+      .spin-animation {
+        animation: spin 0.8s ease-in-out;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      .rainbow-hover {
+        transition: all 0.3s ease;
+      }
+
+      .rainbow-hover:hover {
+        background-image: linear-gradient(90deg,
+            #ff6b6b,
+            #ffd93d,
+            #6bcb77,
+            #4d96ff,
+            #c77dff,
+            #ff6b6b);
+        background-size: 200% auto;
+        color: transparent;
+        -webkit-background-clip: text;
+        background-clip: text;
+        animation: rainbow-shift 2s linear infinite;
+      }
+
+      @keyframes rainbow-shift {
+        0% {
+          background-position: 0% center;
+        }
+
+        100% {
+          background-position: 200% center;
+        }
+      }
+    </style>
+
+    <img id="sidebar-jam" src="img/sidebarjam.png" alt="Spinning Jam" />
+
+    <script>
+      const jam = document.getElementById('sidebar-jam');
+
+      jam.addEventListener('click', () => {
+        jam.classList.remove('spin-animation');
+        void jam.offsetWidth;
+        jam.classList.add('spin-animation');
+      });
+    </script>
+
+</body>
+
+</html>
+
+</body>
+
+</html>
 </body>
 
 </html>
