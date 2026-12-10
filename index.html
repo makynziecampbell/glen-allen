@@ -89,15 +89,10 @@
 
     <div class="relative z-10 self-center px-6 py-24 md:py-32 w-full">
       <div class="hero-rise max-w-5xl mx-auto text-center text-white">
-
         <p
-          class="inline-flex items-center gap-2 rounded-full bg-black/50 px-4 py-1.5 text-sm font-semibold tracking-wide mb-8">
-          <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path d="M12 6v6l4 2" />
-          </svg>
-          Homemade with Care
+          class="inline-flex items-center gap-2 rounded-full bg-primary text-white px-5 py-2 text-sm font-semibold tracking-wide mb-8 shadow-lg">
+          <span>🍑</span>
+          Small-Batch & Homemade
         </p>
 
         <h1 class="font-display text-6xl md:text-8xl lg:text-9xl font-bold leading-[0.95] tracking-tight mb-8">
@@ -110,7 +105,7 @@
         </p>
 
         <div class="flex flex-col sm:flex-row gap-3 justify-center">
-          <a class="btn btn-lg btn-outline text-white border-white/70 hover:bg-white hover:text-black"
+          <a id="confetti-btn" class="btn btn-lg btn-outline text-white border-white/70 hover:bg-white hover:text-black"
             href="#dishes">View Sizes and Prices</a>
         </div>
 
@@ -211,56 +206,396 @@
       </div>
     </section>
 
-    <!-- STORY -->
-    <section class="bg-base-200">
-      <div class="max-w-6xl mx-auto px-6 py-20 md:py-28 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
+    <!-- TOAST-O-METER VOTING -->
+    <section id="toast-meter" class="px-6 py-20 bg-base-200">
+      <div class="max-w-6xl mx-auto text-center">
+        <p class="text-primary font-bold uppercase tracking-widest text-xs mb-3">Community Favorite</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-4">Toast-O-Meter Voting</h2>
+        <p class="text-lg opacity-80 mb-12 max-w-2xl mx-auto">
+          Which Glenallen spread is your favorite? Click the button under a flavor to give it a slice of toast!
+        </p>
 
-        <div data-reveal="left">
-          <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Since 2023</p>
-          <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">Our Story</h2>
 
-          <p class="opacity-80 mb-4 text-lg">
-            Glenallen Preserves was created with a love for homemade jams and the tradition of making food from fresh
-            ingredients. Each batch is carefully prepared using fresh fruit and quality ingredients, with attention
-            given to every step of the process. We believe homemade jam should be simple, flavorful, and something
-            everyone can enjoy.
+        <!-- 3-Column Flavor Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 
-          </p>
 
-          <p class="opacity-80 mb-8">
-            From choosing the fruit to sealing each jar, we take pride in making every batch. Our goal is to bring
-            homemade flavors into your kitchen and create jams that can be enjoyed with family and friends.
-          </p>
+          <!-- Flavor 1: Strawberry -->
+          <div
+            class="card bg-base-100 shadow-xl border border-base-content/10 transition duration-300 hover:-translate-y-1">
+            <div class="card-body items-center text-center">
+              <h3 class="card-title font-display text-2xl">🍓 Classic Strawberry Jam</h3>
+              <p class="opacity-80 my-2">Sweet, chunky, and made for warm morning toast.</p>
 
-          <dl class="grid grid-cols-3 gap-4 border-t border-base-content/10 pt-6">
-            <div>
-              <dt class="text-sm opacity-80">Years open</dt>
-              <dd class="font-display text-3xl font-bold text-primary" data-count>03</dd>
+              <div class="card-actions mt-4">
+                <button class="btn btn-primary" onclick="addToast('strawberry')">
+                  🍞 Yum! (+1 Toast)
+                </button>
+              </div>
+
+
+              <p class="mt-4 text-base font-semibold">
+                Toast-O-Meter: <span id="count-strawberry" class="text-primary text-xl font-bold">0</span> slices
+              </p>
             </div>
-            <div>
-              <dt class="text-sm opacity-80">Jam Flavors </dt>
-              <dd class="font-display text-3xl font-bold text-primary" data-count>07</dd>
+          </div>
+
+
+          <!-- Flavor 2: Blueberry -->
+          <div
+            class="card bg-base-100 shadow-xl border border-base-content/10 transition duration-300 hover:-translate-y-1">
+            <div class="card-body items-center text-center">
+              <h3 class="card-title font-display text-2xl">🫐 Blueberry Jam</h3>
+              <p class="opacity-80 my-2">Bursting with rich, juicy berries and a hint of lemon.</p>
+
+              <div class="card-actions mt-4">
+                <button class="btn btn-primary" onclick="addToast('blueberry')">
+                  🍞 Yum! (+1 Toast)
+                </button>
+              </div>
+
+
+              <p class="mt-4 text-base font-semibold">
+                Toast-O-Meter: <span id="count-blueberry" class="text-primary text-xl font-bold">0</span> slices
+              </p>
             </div>
-            <div>
-              <dt class="text-sm opacity-80">Jelly Flavors </dt>
-              <dd class="font-display text-3xl font-bold text-primary" data-count>04</dd>
+          </div>
+
+
+          <!-- Flavor 3: Grape -->
+          <div
+            class="card bg-base-100 shadow-xl border border-base-content/10 transition duration-300 hover:-translate-y-1">
+            <div class="card-body items-center text-center">
+              <h3 class="card-title font-display text-2xl">🍇 Grape Jelly</h3>
+              <p class="opacity-80 my-2">Smooth, bold, and the ultimate partner for peanut butter.</p>
+
+              <div class="card-actions mt-4">
+                <button class="btn btn-primary" onclick="addToast('grape')">
+                  🍞 Yum! (+1 Toast)
+                </button>
+              </div>
+
+
+              <p class="mt-4 text-base font-semibold">
+                Toast-O-Meter: <span id="count-grape" class="text-primary text-xl font-bold">0</span> slices
+              </p>
             </div>
-          </dl>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ALL FLAVORS TASTE GUIDE -->
+    <section id="flavor-profiles" class="px-6 py-20 max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-primary font-bold uppercase tracking-widest text-xs mb-3">Taste Guide</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold mb-4">All Flavors & Taste Profiles</h2>
+        <p class="text-lg opacity-80 mb-8">
+          Explore all 11 homemade jams and jellies! Filter by category and compare sweetness, tartness, and texture.
+        </p>
+
+
+      </div>
+
+
+      <!-- Responsive Grid for All 11 Flavors -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+        <!-- ==================== JAM FLAVORS ==================== -->
+
+
+        <!-- 1. Blueberry Jam -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jam">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🫐 Blueberry</h3>
+              <span class="badge badge-primary badge-sm">Jam</span>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>65%</span></div>
+                <progress class="progress progress-primary w-full" value="65" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>70%</span></div>
+                <progress class="progress progress-secondary w-full" value="70" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>60%</span></div>
+                <progress class="progress progress-accent w-full" value="60" max="100"></progress>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <figure class="relative" data-reveal="right">
-          <img class="rounded-box shadow-2xl w-full aspect-[4/5] object-cover" src="img/womaninkitchen.png" width="800"
-            height="1000" loading="lazy" alt="A kitchen" />
-          <figcaption
-            class="absolute -bottom-6 left-6 right-6 md:right-auto md:-left-8 card bg-base-100 shadow-xl p-5 max-w-xs">
-            <p class="font-display italic text-lg leading-snug">"The jam knows what to do. We're just here to guide it
-              along."</p>
-            <p class="text-sm opacity-80 mt-2">— Karen Wahl</p>
-          </figcaption>
-        </figure>
+
+        <!-- 2. Strawberry Jam -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jam">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🍓 Strawberry</h3>
+              <span class="badge badge-primary badge-sm">Jam</span>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>85%</span></div>
+                <progress class="progress progress-primary w-full" value="85" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>30%</span></div>
+                <progress class="progress progress-secondary w-full" value="30" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>80%</span></div>
+                <progress class="progress progress-accent w-full" value="80" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 3. Raspberry Jam -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jam">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🍇 Raspberry</h3>
+              <span class="badge badge-primary badge-sm">Jam</span>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>60%</span></div>
+                <progress class="progress progress-primary w-full" value="60" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>85%</span></div>
+                <progress class="progress progress-secondary w-full" value="85" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness & Seeds</span><span>85%</span></div>
+                <progress class="progress progress-accent w-full" value="85" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 4. Seedless Raspberry Jam -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jam">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">✨ Seedless Raspberry</h3>
+              <span class="badge badge-primary badge-sm">Jam</span>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>65%</span></div>
+                <progress class="progress progress-primary w-full" value="65" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>80%</span></div>
+                <progress class="progress progress-secondary w-full" value="80" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>35% (No Seeds)</span></div>
+                <progress class="progress progress-accent w-full" value="35" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 5. Blackberry Jam -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jam">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🫐 Blackberry</h3>
+              <span class="badge badge-primary badge-sm">Jam</span>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>70%</span></div>
+                <progress class="progress progress-primary w-full" value="70" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>65%</span></div>
+                <progress class="progress progress-secondary w-full" value="65" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>75%</span></div>
+                <progress class="progress progress-accent w-full" value="75" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 6. Peach Cobbler Jam -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jam">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🍑 Peach Cobbler</h3>
+              <span class="badge badge-primary badge-sm">Jam</span>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>90%</span></div>
+                <progress class="progress progress-primary w-full" value="90" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>25%</span></div>
+                <progress class="progress progress-secondary w-full" value="25" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>85%</span></div>
+                <progress class="progress progress-accent w-full" value="85" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 7. Sugar Free Strawberry Jam -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jam">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🍓 Sugar-Free Strawberry</h3>
+              <div class="flex gap-1">
+                <span class="badge badge-success badge-sm">Sugar-Free</span>
+                <span class="badge badge-primary badge-sm">Jam</span>
+              </div>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>60%</span></div>
+                <progress class="progress progress-primary w-full" value="60" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>45%</span></div>
+                <progress class="progress progress-secondary w-full" value="45" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>80%</span></div>
+                <progress class="progress progress-accent w-full" value="80" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ==================== JELLY FLAVORS ==================== -->
+
+
+        <!-- 8. Apple Pie Jelly -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jelly">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2">
+              <h3 class="card-title font-display text-xl">🥧 Apple Pie</h3>
+              <span class="badge badge-secondary badge-sm">Jelly</span>
+            </div>
+            <p class="text-xs opacity-70 mb-2">Apple cider, cinnamon & warm spices</p>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>80%</span></div>
+                <progress class="progress progress-primary w-full" value="80" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness & Spice</span><span>50%</span></div>
+                <progress class="progress progress-secondary w-full" value="50" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>0% (Smooth)</span></div>
+                <progress class="progress progress-accent w-full" value="0" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 9. Strawberry Jelly -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jelly">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🍓 Strawberry</h3>
+              <span class="badge badge-secondary badge-sm">Jelly</span>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>90%</span></div>
+                <progress class="progress progress-primary w-full" value="90" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>25%</span></div>
+                <progress class="progress progress-secondary w-full" value="25" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>0% (Smooth)</span></div>
+                <progress class="progress progress-accent w-full" value="0" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 10. Grape Jelly -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jelly">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🍇 Grape</h3>
+              <span class="badge badge-secondary badge-sm">Jelly</span>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>95%</span></div>
+                <progress class="progress progress-primary w-full" value="95" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>20%</span></div>
+                <progress class="progress progress-secondary w-full" value="20" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>0% (Smooth)</span></div>
+                <progress class="progress progress-accent w-full" value="0" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- 11. Sugar Free Grape Jelly -->
+        <div class="card bg-base-200 shadow-md border border-base-content/10 flavor-item" data-category="jelly">
+          <div class="card-body">
+            <div class="flex justify-between items-start gap-2 mb-3">
+              <h3 class="card-title font-display text-xl">🍇 Sugar-Free Grape</h3>
+              <div class="flex gap-1">
+                <span class="badge badge-success badge-sm">Sugar-Free</span>
+                <span class="badge badge-secondary badge-sm">Jelly</span>
+              </div>
+            </div>
+            <div class="space-y-3 text-xs font-semibold">
+              <div>
+                <div class="flex justify-between mb-1"><span>Sweetness</span><span>70%</span></div>
+                <progress class="progress progress-primary w-full" value="70" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Tartness</span><span>30%</span></div>
+                <progress class="progress progress-secondary w-full" value="30" max="100"></progress>
+              </div>
+              <div>
+                <div class="flex justify-between mb-1"><span>Fruit Chunkiness</span><span>0% (Smooth)</span></div>
+                <progress class="progress progress-accent w-full" value="0" max="100"></progress>
+              </div>
+            </div>
+          </div>
+        </div>
+
 
       </div>
     </section>
+
 
     <!-- JAM FLAVORS -->
     <section class="py-20 md:py-28" aria-labelledby="jam-title">
@@ -270,7 +605,8 @@
           <div class="max-w-2xl">
             <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Flavor</p>
             <h2 id="jam-title" class="font-display text-4xl md:text-5xl font-bold mb-4">Our Jam Flavors</h2>
-            <p class="text-lg opacity-80">Discover our lineup of homemade jam flavors, made with real fruit and classic
+            <p class="text-lg opacity-80">Discover our lineup of homemade jam flavors, made with real fruit and
+              classic
               recipes.</p>
           </div>
 
@@ -410,10 +746,10 @@
           width="1200" height="900" loading="lazy" alt="Jam making space" />
         <img class="rounded-box aspect-square w-full object-cover shadow-lg" src="img/spooningjam.jpg" width="1200"
           height="900" loading="lazy" alt="Homemade preserves" />
-        <img class="rounded-box aspect-square w-full object-cover shadow-lg" src="img/jaminjars.png" width="1200"
+        <img class="rounded-box aspect-square w-full object-cover shadow-lg" src="img/jaminjar.webp" width="1200"
           height="900" loading="lazy" alt="Fresh Fruit" />
       </div>
-      </div>
+
 
       <div class="md:col-span-2" data-reveal="right">
         <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Glenallen Preserves</p>
@@ -421,7 +757,8 @@
 
         <p class="opacity-80 mb-6">
           Fresh fruit is cooked on the stove until it begins to boil. Sugar, butter, and pectin are added, and the
-          mixture is stirred in a special jam-making kettle until it reaches the right consistency. The finished jam is
+          mixture is stirred in a special jam-making kettle until it reaches the right consistency. The finished jam
+          is
           poured into jars, sealed with lids, and placed in a boiling water bath to complete the canning process. Once
           ready, the jars are labeled and made available for purchase, ready to be enjoyed at home!
         </p>
@@ -453,31 +790,98 @@
       </div>
 
     </section>
-
     <!-- QUOTE -->
-    <section class="bg-base-200 px-6 py-20 md:py-28">
-      <figure class="max-w-3xl mx-auto text-center" data-reveal="zoom">
-        <span class="inline-block text-primary mb-6">
-          <svg class="size-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path
-              d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" />
-            <path
-              d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" />
-          </svg>
-        </span>
-        <blockquote>
-          <p class="font-display text-3xl md:text-4xl italic leading-snug mb-6">
-            Absolutely awesome jams! I ended up putting my jam on everything and used it up the week I got it. Can’t
-            wait to buy some more.
-          </p>
-        </blockquote>
-        <figcaption class="opacity-80">— Alice <cite>from New York</cite></figcaption>
-      </figure>
+    <section class="relative overflow-hidden bg-base-200 w-full px-6 py-20 md:py-28">
+      <div class="relative max-w-6xl mx-auto">
+
+        <!-- BIG LEFT EMOJIS -->
+        <span class="side-fruit hidden xl:block top-24 -left-24" style="animation-delay: 0s;"
+          aria-hidden="true">🍓</span>
+        <span class="side-fruit hidden xl:block -bottom-6 -left-24" style="animation-delay: 1.5s;"
+          aria-hidden="true">🫐</span>
+
+        <!-- BIG RIGHT EMOJIS -->
+        <span class="side-fruit hidden xl:block top-20 -right-24" style="animation-delay: 0.7s;"
+          aria-hidden="true">🍑</span>
+        <span class="side-fruit hidden xl:block -bottom-6 -right-24" style="animation-delay: 2.2s;"
+          aria-hidden="true">🍇</span>
+
+        <div class="max-w-2xl mb-12" data-reveal>
+          <p class="eyebrow text-primary font-bold uppercase tracking-widest text-xs mb-3">Reviews</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold">What Our Customers Say</h2>
+        </div>
+
+        <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+          <!-- REVIEW 1 (ALICE) -->
+          <article
+            class="card bg-base-100 shadow-lg p-8 justify-between transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
+            data-reveal>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <div class="text-primary text-lg tracking-wider" aria-label="5 out of 5 stars">★★★★★</div>
+                <span class="badge badge-primary badge-outline font-semibold">Strawberry Jam</span>
+              </div>
+              <blockquote>
+                <p class="font-display text-xl italic leading-snug mb-6">
+                  “Absolutely awesome jams! I ended up putting my jam on everything and used it up the week I got it.
+                  Can’t wait to buy some more.”
+                </p>
+              </blockquote>
+            </div>
+            <p class="text-sm font-semibold opacity-80 border-t border-base-content/10 pt-4">
+              — Alice <span class="font-normal opacity-75">from New York</span>
+            </p>
+          </article>
+
+          <!-- REVIEW 2 -->
+          <article
+            class="card bg-base-100 shadow-lg p-8 justify-between transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
+            data-reveal>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <div class="text-primary text-lg tracking-wider" aria-label="5 out of 5 stars">★★★★★</div>
+                <span class="badge badge-primary badge-outline font-semibold">Peach Cobbler</span>
+              </div>
+              <blockquote>
+                <p class="font-display text-xl italic leading-snug mb-6">
+                  “Tastes just like fresh fruit straight off the stove. The Peach Cobbler jam on warm biscuits is
+                  honestly unbeatable.”
+                </p>
+              </blockquote>
+            </div>
+            <p class="text-sm font-semibold opacity-80 border-t border-base-content/10 pt-4">
+              — Marcus <span class="font-normal opacity-75">from Ohio</span>
+            </p>
+          </article>
+
+          <!-- REVIEW 3 -->
+          <article
+            class="card bg-base-100 shadow-lg p-8 justify-between transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
+            data-reveal>
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <div class="text-primary text-lg tracking-wider" aria-label="5 out of 5 stars">★★★★★</div>
+                <span class="badge badge-primary badge-outline font-semibold">Apple Pie Jelly</span>
+              </div>
+              <blockquote>
+                <p class="font-display text-xl italic leading-snug mb-6">
+                  “Bought a few 4 oz jars as gifts and ended up keeping two for myself. You can really tell every jar is
+                  homemade with care.”
+                </p>
+              </blockquote>
+            </div>
+            <p class="text-sm font-semibold opacity-80 border-t border-base-content/10 pt-4">
+              — Sarah <span class="font-normal opacity-75">from Pennsylvania</span>
+            </p>
+          </article>
+
+        </div>
+      </div>
     </section>
 
     <!-- FINAL SECTION -->
-    <section class="bg-primary text-primary-content px-6 py-20 md:py-24">
+    <section class="bg-primary text-primary-content w-full px-6 py-20 md:py-24">
       <div class="max-w-3xl mx-auto text-center" data-reveal>
         <h2 class="font-display text-3xl md:text-5xl font-bold mb-6 rainbow-hover">Enjoy Homemade Jams and Jellies</h2>
         <p class="mb-8 text-lg rainbow-hover">Find your favorite flavor and choose the perfect jar size for your home.
@@ -486,7 +890,6 @@
     </section>
 
   </main>
-
 
   <!-- FOOTER -->
   < <footer class="bg-base-300 text-base-content">
@@ -630,15 +1033,140 @@
         void jam.offsetWidth;
         jam.classList.add('spin-animation');
       });
+
+      // PIXEL CONFETTI SCRIPT
+      const confettiBtn = document.getElementById('confetti-btn');
+      const jamColors = ['#ff4d6d', '#B83B5E', '#EE9F31', '#ffd166', '#9b5de5', '#ff758f'];
+
+      confettiBtn.addEventListener('click', (e) => {
+        const rect = confettiBtn.getBoundingClientRect();
+        const originX = e.clientX || rect.left + rect.width / 2;
+        const originY = e.clientY || rect.top + rect.height / 2;
+
+        for (let i = 0; i < 35; i++) {
+          createPixel(originX, originY);
+        }
+      });
+
+      function createPixel(x, y) {
+        const pixel = document.createElement('div');
+        pixel.classList.add('pixel-confetti');
+
+        const color = jamColors[Math.floor(Math.random() * jamColors.length)];
+        const sizes = [6, 8, 10];
+        const size = sizes[Math.floor(Math.random() * sizes.length)];
+
+        pixel.style.backgroundColor = color;
+        pixel.style.width = `${size}px`;
+        pixel.style.height = `${size}px`;
+        pixel.style.left = `${x}px`;
+        pixel.style.top = `${y}px`;
+
+        document.body.appendChild(pixel);
+
+        const angle = Math.random() * Math.PI * 2;
+        const velocity = 60 + Math.random() * 140;
+        const destX = Math.cos(angle) * velocity;
+        const destY = Math.sin(angle) * velocity - 40;
+        const rotation = (Math.random() - 0.5) * 360;
+
+        const animation = pixel.animate([
+          {
+            transform: 'translate(0, 0) rotate(0deg) scale(1)',
+            opacity: 1
+          },
+          {
+            transform: `translate(${destX}px, ${destY + 90}px) rotate(${rotation}deg) scale(0.4)`,
+            opacity: 0
+          }
+        ], {
+          duration: 650 + Math.random() * 350,
+          easing: 'cubic-bezier(0.25, 1, 0.5, 1)'
+        });
+
+        animation.onfinish = () => pixel.remove();
+      }
+    </script>
+    <script>
+      const votes = {
+        strawberry: 0,
+        blueberry: 0,
+        grape: 0
+      };
+
+
+      function addToast(flavor) {
+        votes[flavor]++;
+        document.getElementById("count-" + flavor).innerText = votes[flavor];
+      }
+    </script>
+    <script>
+      // 1. Toast-O-Meter Voting (Strawberry, Blueberry, Grape)
+      const votes = {
+        strawberry: 0,
+        blueberry: 0,
+        grape: 0
+      };
+
+
+      function addToast(flavor) {
+        votes[flavor]++;
+        document.getElementById("count-" + flavor).innerText = votes[flavor];
+      }
+
+
+      // 2. Flavor Pairing Matcher
+      function suggestPairing() {
+        const food = document.getElementById("food-select").value;
+        const resultBox = document.getElementById("pairing-result");
+        const title = document.getElementById("pairing-title");
+        const desc = document.getElementById("pairing-desc");
+
+
+        resultBox.classList.remove("hidden");
+
+
+        if (food === "pb") {
+          title.innerText = "🍇 Concord Grape Jelly";
+          desc.innerText = "You can't beat a classic PB&J! Our smooth grape jelly balances salty peanut butter perfectly.";
+        } else if (food === "pancakes") {
+          title.innerText = "🥧 Apple Pie Jelly or 🫐 Wild Blueberry Jam";
+          desc.innerText = "Warm pancakes with spiced Apple Pie Jelly or sweet-tart Blueberry Jam are the ultimate weekend breakfast!";
+        } else if (food === "biscuits") {
+          title.innerText = "🍑 Peach Cobbler Jam";
+          desc.innerText = "Chunky Peach Cobbler Jam melts right into flaky, warm biscuits for a homemade dessert vibe.";
+        } else if (food === "cheese") {
+          title.innerText = "🍇 Raspberry or 🫐 Blackberry Jam";
+          desc.innerText = "Spoon tart raspberry or blackberry jam over cream cheese with crackers for an instant party snack!";
+        }
+      }
+
+
+      // 3. Filter All 11 Flavors (All, Jams, Jellies)
+      function filterFlavors(category, clickedButton) {
+        // Update active button style
+        const buttons = document.querySelectorAll("#flavor-filters .btn");
+        buttons.forEach(btn => {
+          btn.classList.remove("btn-primary");
+          btn.classList.add("btn-outline");
+        });
+        clickedButton.classList.remove("btn-outline");
+        clickedButton.classList.add("btn-primary");
+
+
+        // Show or hide flavor cards directly using style.display
+        const cards = document.querySelectorAll(".flavor-item");
+        cards.forEach(card => {
+          if (category === "all" || card.getAttribute("data-category") === category) {
+            card.style.display = "flex";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      }
     </script>
 
-</body>
 
-</html>
-
-</body>
-
-</html>
 </body>
 
 </html>
