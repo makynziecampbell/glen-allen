@@ -21,7 +21,7 @@
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Inter:wght@400..700&display=swap"
     rel="stylesheet" />
 
-  <link rel="icon" href="img/jamicon.jpg" type="image/svg+xml" />
+  <link rel="icon" href="img/Firefly.png" type="image/svg+xml" />
   <meta name="theme-color" content="#231a22" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="custom.css" />
@@ -64,7 +64,7 @@
     <div class="navbar-center">
       <a class="flex items-center gap-3 font-display text-2xl md:text-3xl font-bold tracking-tight" href="index.html">
 
-        <img src="img/jamicon.jpg" alt="Glenallen Preserves Logo" class="h-12 w-12 object-contain">
+        <img src="img/Firefly.png" alt="Glenallen Preserves Logo" class="h-12 w-12 object-contain">
 
         <span>
           Glenallen Preserves<span class="text-primary">.</span>
@@ -924,247 +924,239 @@
       </div>
 
       <!-- SECOND SECTION -->
-      <div>
-        <h2 class="footer-title">Glenallen Preserves</h2>
-        <p class="opacity-80">
-          Homemade jams and jellies in a variety of flavors and sizes.
-        </p>
+
+
+
+      <!-- STRAWBERRY CURSOR -->
+      <style>
+        html,
+        body,
+        *,
+        a,
+        button {
+          cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><text y='24' font-size='24'>🍓</text></svg>") 16 16, auto !important;
+        }
+      </style>
+
+      <!-- CREDITS -->
+      <div class="border-t border-base-content/10">
+        <div
+          class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row md:items-start md:justify-between gap-4 text-sm">
+          <p class="opacity-80">© <span data-year>2026</span> Glenallen Preserves. Built with dais
+            yUI and Tailwind CSS;
+            icons by Lucide.</p>
+        </div>
       </div>
 
-    </div>
+      </footer>
 
+      <!-- BACK TO TOP -->
+      <a class="to-top" href="#top" data-to-top hidden aria-label="Back to top">
+        <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m5 12 7-7 7 7" />
+          <path d="M12 19V5" />
+        </svg>
+      </a>
 
-
-    <!-- STRAWBERRY CURSOR -->
-    <style>
-      html,
-      body,
-      *,
-      a,
-      button {
-        cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><text y='24' font-size='24'>🍓</text></svg>") 16 16, auto !important;
-      }
-    </style>
-
-    <!-- CREDITS -->
-    <div class="border-t border-base-content/10">
-      <div
-        class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row md:items-start md:justify-between gap-4 text-sm">
-        <p class="opacity-80">© <span data-year>2026</span> Glenallen Preserves. Built with dais
-          yUI and Tailwind CSS;
-          icons by Lucide.</p>
-      </div>
-    </div>
-
-    </footer>
-
-    <!-- BACK TO TOP -->
-    <a class="to-top" href="#top" data-to-top hidden aria-label="Back to top">
-      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-        stroke-linejoin="round" aria-hidden="true">
-        <path d="m5 12 7-7 7 7" />
-        <path d="M12 19V5" />
-      </svg>
-    </a>
-
-    <script src="js/site.js"></script>
-    <!-- SPINNING SIDEBAR JAM & RAINBOW HOVER -->
-    <style>
-      #sidebar-jam {
-        position: fixed;
-        right: 20px;
-        bottom: 60px;
-        width: 280px;
-        z-index: 1000;
-        user-select: none;
-      }
-
-      .spin-animation {
-        animation: spin 0.8s ease-in-out;
-      }
-
-      @keyframes spin {
-        0% {
-          transform: rotate(0deg);
+      <script src="js/site.js"></script>
+      <!-- SPINNING SIDEBAR JAM & RAINBOW HOVER -->
+      <style>
+        #sidebar-jam {
+          position: fixed;
+          right: 20px;
+          bottom: 60px;
+          width: 280px;
+          z-index: 1000;
+          user-select: none;
         }
 
-        100% {
-          transform: rotate(360deg);
-        }
-      }
-
-      .rainbow-hover {
-        transition: all 0.3s ease;
-      }
-
-      .rainbow-hover:hover {
-        background-image: linear-gradient(90deg,
-            #ff6b6b,
-            #ffd93d,
-            #6bcb77,
-            #4d96ff,
-            #c77dff,
-            #ff6b6b);
-        background-size: 200% auto;
-        color: transparent;
-        -webkit-background-clip: text;
-        background-clip: text;
-        animation: rainbow-shift 2s linear infinite;
-      }
-
-      @keyframes rainbow-shift {
-        0% {
-          background-position: 0% center;
+        .spin-animation {
+          animation: spin 0.8s ease-in-out;
         }
 
-        100% {
-          background-position: 200% center;
-        }
-      }
-    </style>
-
-    <img id="sidebar-jam" src="img/sidebarjam.png" alt="Spinning Jam" />
-
-    <script>
-      const jam = document.getElementById('sidebar-jam');
-
-      jam.addEventListener('click', () => {
-        jam.classList.remove('spin-animation');
-        void jam.offsetWidth;
-        jam.classList.add('spin-animation');
-      });
-
-      // PIXEL CONFETTI SCRIPT
-      const confettiBtn = document.getElementById('confetti-btn');
-      const jamColors = ['#ff4d6d', '#B83B5E', '#EE9F31', '#ffd166', '#9b5de5', '#ff758f'];
-
-      confettiBtn.addEventListener('click', (e) => {
-        const rect = confettiBtn.getBoundingClientRect();
-        const originX = e.clientX || rect.left + rect.width / 2;
-        const originY = e.clientY || rect.top + rect.height / 2;
-
-        for (let i = 0; i < 35; i++) {
-          createPixel(originX, originY);
-        }
-      });
-
-      function createPixel(x, y) {
-        const pixel = document.createElement('div');
-        pixel.classList.add('pixel-confetti');
-
-        const color = jamColors[Math.floor(Math.random() * jamColors.length)];
-        const sizes = [6, 8, 10];
-        const size = sizes[Math.floor(Math.random() * sizes.length)];
-
-        pixel.style.backgroundColor = color;
-        pixel.style.width = `${size}px`;
-        pixel.style.height = `${size}px`;
-        pixel.style.left = `${x}px`;
-        pixel.style.top = `${y}px`;
-
-        document.body.appendChild(pixel);
-
-        const angle = Math.random() * Math.PI * 2;
-        const velocity = 60 + Math.random() * 140;
-        const destX = Math.cos(angle) * velocity;
-        const destY = Math.sin(angle) * velocity - 40;
-        const rotation = (Math.random() - 0.5) * 360;
-
-        const animation = pixel.animate([
-          {
-            transform: 'translate(0, 0) rotate(0deg) scale(1)',
-            opacity: 1
-          },
-          {
-            transform: `translate(${destX}px, ${destY + 90}px) rotate(${rotation}deg) scale(0.4)`,
-            opacity: 0
+        @keyframes spin {
+          0% {
+            transform: rotate(0deg);
           }
-        ], {
-          duration: 650 + Math.random() * 350,
-          easing: 'cubic-bezier(0.25, 1, 0.5, 1)'
-        });
 
-        animation.onfinish = () => pixel.remove();
-      }
-    </script>
-    <script>
-      const votes = {
-        strawberry: 0,
-        blueberry: 0,
-        grape: 0
-      };
-
-
-      function addToast(flavor) {
-        votes[flavor]++;
-        document.getElementById("count-" + flavor).innerText = votes[flavor];
-      }
-    </script>
-    <script>
-      // 1. Toast-O-Meter Voting (Strawberry, Blueberry, Grape)
-      const votes = {
-        strawberry: 0,
-        blueberry: 0,
-        grape: 0
-      };
-
-
-      function addToast(flavor) {
-        votes[flavor]++;
-        document.getElementById("count-" + flavor).innerText = votes[flavor];
-      }
-
-
-      // 2. Flavor Pairing Matcher
-      function suggestPairing() {
-        const food = document.getElementById("food-select").value;
-        const resultBox = document.getElementById("pairing-result");
-        const title = document.getElementById("pairing-title");
-        const desc = document.getElementById("pairing-desc");
-
-
-        resultBox.classList.remove("hidden");
-
-
-        if (food === "pb") {
-          title.innerText = "🍇 Concord Grape Jelly";
-          desc.innerText = "You can't beat a classic PB&J! Our smooth grape jelly balances salty peanut butter perfectly.";
-        } else if (food === "pancakes") {
-          title.innerText = "🥧 Apple Pie Jelly or 🫐 Wild Blueberry Jam";
-          desc.innerText = "Warm pancakes with spiced Apple Pie Jelly or sweet-tart Blueberry Jam are the ultimate weekend breakfast!";
-        } else if (food === "biscuits") {
-          title.innerText = "🍑 Peach Cobbler Jam";
-          desc.innerText = "Chunky Peach Cobbler Jam melts right into flaky, warm biscuits for a homemade dessert vibe.";
-        } else if (food === "cheese") {
-          title.innerText = "🍇 Raspberry or 🫐 Blackberry Jam";
-          desc.innerText = "Spoon tart raspberry or blackberry jam over cream cheese with crackers for an instant party snack!";
+          100% {
+            transform: rotate(360deg);
+          }
         }
-      }
 
+        .rainbow-hover {
+          transition: all 0.3s ease;
+        }
 
-      // 3. Filter All 11 Flavors (All, Jams, Jellies)
-      function filterFlavors(category, clickedButton) {
-        // Update active button style
-        const buttons = document.querySelectorAll("#flavor-filters .btn");
-        buttons.forEach(btn => {
-          btn.classList.remove("btn-primary");
-          btn.classList.add("btn-outline");
+        .rainbow-hover:hover {
+          background-image: linear-gradient(90deg,
+              #ff6b6b,
+              #ffd93d,
+              #6bcb77,
+              #4d96ff,
+              #c77dff,
+              #ff6b6b);
+          background-size: 200% auto;
+          color: transparent;
+          -webkit-background-clip: text;
+          background-clip: text;
+          animation: rainbow-shift 2s linear infinite;
+        }
+
+        @keyframes rainbow-shift {
+          0% {
+            background-position: 0% center;
+          }
+
+          100% {
+            background-position: 200% center;
+          }
+        }
+      </style>
+
+      <img id="sidebar-jam" src="img/sidebarjam.png" alt="Spinning Jam" />
+
+      <script>
+        const jam = document.getElementById('sidebar-jam');
+
+        jam.addEventListener('click', () => {
+          jam.classList.remove('spin-animation');
+          void jam.offsetWidth;
+          jam.classList.add('spin-animation');
         });
-        clickedButton.classList.remove("btn-outline");
-        clickedButton.classList.add("btn-primary");
 
+        // PIXEL CONFETTI SCRIPT
+        const confettiBtn = document.getElementById('confetti-btn');
+        const jamColors = ['#ff4d6d', '#B83B5E', '#EE9F31', '#ffd166', '#9b5de5', '#ff758f'];
 
-        // Show or hide flavor cards directly using style.display
-        const cards = document.querySelectorAll(".flavor-item");
-        cards.forEach(card => {
-          if (category === "all" || card.getAttribute("data-category") === category) {
-            card.style.display = "flex";
-          } else {
-            card.style.display = "none";
+        confettiBtn.addEventListener('click', (e) => {
+          const rect = confettiBtn.getBoundingClientRect();
+          const originX = e.clientX || rect.left + rect.width / 2;
+          const originY = e.clientY || rect.top + rect.height / 2;
+
+          for (let i = 0; i < 35; i++) {
+            createPixel(originX, originY);
           }
         });
-      }
-    </script>
+
+        function createPixel(x, y) {
+          const pixel = document.createElement('div');
+          pixel.classList.add('pixel-confetti');
+
+          const color = jamColors[Math.floor(Math.random() * jamColors.length)];
+          const sizes = [6, 8, 10];
+          const size = sizes[Math.floor(Math.random() * sizes.length)];
+
+          pixel.style.backgroundColor = color;
+          pixel.style.width = `${size}px`;
+          pixel.style.height = `${size}px`;
+          pixel.style.left = `${x}px`;
+          pixel.style.top = `${y}px`;
+
+          document.body.appendChild(pixel);
+
+          const angle = Math.random() * Math.PI * 2;
+          const velocity = 60 + Math.random() * 140;
+          const destX = Math.cos(angle) * velocity;
+          const destY = Math.sin(angle) * velocity - 40;
+          const rotation = (Math.random() - 0.5) * 360;
+
+          const animation = pixel.animate([
+            {
+              transform: 'translate(0, 0) rotate(0deg) scale(1)',
+              opacity: 1
+            },
+            {
+              transform: `translate(${destX}px, ${destY + 90}px) rotate(${rotation}deg) scale(0.4)`,
+              opacity: 0
+            }
+          ], {
+            duration: 650 + Math.random() * 350,
+            easing: 'cubic-bezier(0.25, 1, 0.5, 1)'
+          });
+
+          animation.onfinish = () => pixel.remove();
+        }
+      </script>
+      <script>
+        const votes = {
+          strawberry: 0,
+          blueberry: 0,
+          grape: 0
+        };
+
+
+        function addToast(flavor) {
+          votes[flavor]++;
+          document.getElementById("count-" + flavor).innerText = votes[flavor];
+        }
+      </script>
+      <script>
+        // 1. Toast-O-Meter Voting (Strawberry, Blueberry, Grape)
+        const votes = {
+          strawberry: 0,
+          blueberry: 0,
+          grape: 0
+        };
+
+
+        function addToast(flavor) {
+          votes[flavor]++;
+          document.getElementById("count-" + flavor).innerText = votes[flavor];
+        }
+
+
+        // 2. Flavor Pairing Matcher
+        function suggestPairing() {
+          const food = document.getElementById("food-select").value;
+          const resultBox = document.getElementById("pairing-result");
+          const title = document.getElementById("pairing-title");
+          const desc = document.getElementById("pairing-desc");
+
+
+          resultBox.classList.remove("hidden");
+
+
+          if (food === "pb") {
+            title.innerText = "🍇 Concord Grape Jelly";
+            desc.innerText = "You can't beat a classic PB&J! Our smooth grape jelly balances salty peanut butter perfectly.";
+          } else if (food === "pancakes") {
+            title.innerText = "🥧 Apple Pie Jelly or 🫐 Wild Blueberry Jam";
+            desc.innerText = "Warm pancakes with spiced Apple Pie Jelly or sweet-tart Blueberry Jam are the ultimate weekend breakfast!";
+          } else if (food === "biscuits") {
+            title.innerText = "🍑 Peach Cobbler Jam";
+            desc.innerText = "Chunky Peach Cobbler Jam melts right into flaky, warm biscuits for a homemade dessert vibe.";
+          } else if (food === "cheese") {
+            title.innerText = "🍇 Raspberry or 🫐 Blackberry Jam";
+            desc.innerText = "Spoon tart raspberry or blackberry jam over cream cheese with crackers for an instant party snack!";
+          }
+        }
+
+
+        // 3. Filter All 11 Flavors (All, Jams, Jellies)
+        function filterFlavors(category, clickedButton) {
+          // Update active button style
+          const buttons = document.querySelectorAll("#flavor-filters .btn");
+          buttons.forEach(btn => {
+            btn.classList.remove("btn-primary");
+            btn.classList.add("btn-outline");
+          });
+          clickedButton.classList.remove("btn-outline");
+          clickedButton.classList.add("btn-primary");
+
+
+          // Show or hide flavor cards directly using style.display
+          const cards = document.querySelectorAll(".flavor-item");
+          cards.forEach(card => {
+            if (category === "all" || card.getAttribute("data-category") === category) {
+              card.style.display = "flex";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        }
+      </script>
 
 
 </body>
