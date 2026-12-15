@@ -37,6 +37,8 @@ label {
   --color-bg: #C86D51;
   --color-ivory: #FAF3E0;
 
+  /* Turns all default page text on the pink background white */
+  --color-base-content: #FFFFFF;
 }
 
 html {
@@ -44,8 +46,18 @@ html {
 }
 
 body {
-  background-color: var(--color-secondary);
-  color: var(--color-dark);
+  background-color: var(--color-secondary) !important;
+  color: #FFFFFF !important;
+}
+
+footer {
+  background-color: var(--color-secondary) !important;
+  color: #FFFFFF !important;
+}
+
+/* Keeps text inside your light-colored cards dark and readable */
+.card {
+  color: #2B1B17;
 }
 
 .hero {
@@ -55,14 +67,9 @@ body {
 }
 
 .hero h1 {
-  text-shadow: 2px 2px 5px var(--color-dark);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
   font-size: clamp(3rem, 7vw, 95px);
-  color: var(--color-black);
-}
-
-footer {
-  background-color: var(--color-secondary);
-  color: var(--color-black);
+  color: #FFFFFF;
 }
 
 /* PIXEL CONFETTI PARTICLES */
@@ -129,7 +136,40 @@ footer {
   }
 }
 
-body {
-  background-color: var(--color-secondary);
-  color: var(--color-dark);
+/* White subtext/eyebrows and checkmarks on the pink background */
+.eyebrow,
+section>div>p.text-primary,
+ul li svg.text-primary {
+  color: #FFFFFF !important;
+}
+
+/* Keep the text inside your light-colored cards black */
+.card,
+.card h3,
+.card p,
+.card span {
+  color: #000000 !important;
+}
+
+/* Keep the star ratings and prices inside cards plum (#4A192C) so they stand out */
+.card .text-primary {
+  color: #4A192C !important;
+}
+
+/* White text on the pink background */
+[data-theme='jam'] {
+  --color-base-content: #FFFFFF;
+}
+
+body,
+footer {
+  background-color: var(--color-secondary) !important;
+  color: #FFFFFF !important;
+}
+
+/* Black text on white/light backgrounds and cards */
+.bg-base-100:not(body),
+.bg-base-200,
+.card {
+  color: #000000 !important;
 }
